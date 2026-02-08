@@ -1,0 +1,3375 @@
+1. Java was originally developed by:
+
+A. Dennis Ritchie
+B. James Gosling
+C. Bjarne Stroustrup
+D. Guido van Rossum
+
+Ans: B
+
+2. Java 1.0 was released in:
+
+A. 1991
+B. 1993
+C. 1995
+D. 1997
+
+Ans: C
+
+3. Sun Microsystems was acquired by Oracle in:
+
+A. 2005
+B. 2008
+C. 2010
+D. 2012
+
+Ans: C
+
+4. WORA in Java stands for:
+
+A. Write Once Read Anywhere
+B. Write Once Run Anywhere
+C. Work Once Run Anywhere
+D. Write Only Run Always
+
+Ans: B
+
+5. Java achieves platform independence using:
+
+A. Compiler
+B. Interpreter
+C. Bytecode
+D. JIT
+
+Ans: C
+
+6. Java bytecode is executed by:
+
+A. JRE
+B. JDK
+C. JVM
+D. OS
+
+Ans: C
+
+7. Which is NOT a feature of Java?
+
+A. Object Oriented
+B. Platform Independent
+C. Pointer Arithmetic
+D. Secure
+
+Ans: C
+
+8. Java is robust because of:
+
+A. Explicit pointers
+B. Manual memory allocation
+C. Strong memory management
+D. Macros
+
+Ans: C
+
+9. Automatic garbage collection runs on:
+
+A. Compiler
+B. OS
+C. JVM
+D. JDK
+
+Ans: C
+
+10. Which feature allows Java to load classes at runtime?
+
+A. Static loading
+B. Dynamic loading
+C. Compilation
+D. Linking
+
+Ans: B
+
+11. JVM stands for:
+
+A. Java Visual Machine
+B. Java Virtual Method
+C. Java Virtual Machine
+D. Java Verified Machine
+
+Ans: C
+
+12. JVM is called “virtual” because:
+
+A. It uses virtual memory
+B. It is imaginary hardware
+C. It is a program under execution
+D. It exists only online
+
+Ans: C
+
+13. Which component loads class files?
+
+A. Execution Engine
+B. Garbage Collector
+C. ClassLoader
+D. JIT Compiler
+
+Ans: C
+
+14. Which ClassLoader has the highest priority?
+
+A. Application
+B. Extension
+C. Bootstrap
+D. Custom
+
+Ans: C
+
+15. Bootstrap ClassLoader loads classes from:
+
+A. ext folder
+B. Application classpath
+C. rt.jar
+D. bin directory
+
+Ans: C
+
+16. Which phase checks bytecode correctness?
+
+A. Loading
+B. Linking – Verify
+C. Initialization
+D. Execution
+
+Ans: B
+
+17. Static variables get memory during:
+
+A. Loading
+B. Verification
+C. Preparation
+D. Initialization
+
+Ans: C
+
+18. Original values are assigned to static variables during:
+
+A. Loading
+B. Linking
+C. Initialization
+D. Execution
+
+Ans: C
+
+19. Which memory area stores class-level data?
+
+A. Heap
+B. Stack
+C. Method Area
+D. PC Register
+
+Ans: C
+
+20. Objects are stored in:
+
+A. Stack
+B. Method Area
+C. Heap
+D. PC Register
+
+Ans: C
+
+21. Stack memory is:
+
+A. Shared
+B. Thread-safe
+C. Common
+D. Static
+
+Ans: B
+
+22. Each method call creates:
+
+A. Object
+B. Heap block
+C. Stack frame
+D. Thread
+
+Ans: C
+
+23. Which stack frame part stores local variables?
+
+A. Operand stack
+B. Frame data
+C. Local Variable Array
+D. Method area
+
+Ans: C
+
+24. PC Register stores:
+
+A. Object address
+B. Next instruction address
+C. Method name
+D. Stack size
+
+Ans: B
+
+25. Native methods are stored in:
+
+A. Heap
+B. Stack
+C. Native Method Stack
+D. Method Area
+
+Ans: C
+
+26. Interpreter executes bytecode:
+
+A. Slowly
+B. Once
+C. Only compiled code
+D. In background
+
+Ans: A
+
+27. JIT compiler improves performance by:
+
+A. Interpreting repeatedly
+B. Converting bytecode to native code
+C. Increasing memory
+D. Removing GC
+
+Ans: B
+
+28. Garbage Collector removes:
+
+A. Classes
+B. Threads
+C. Unreferenced objects
+D. Bytecode
+
+Ans: C
+
+29. Calling System.gc():
+
+A. Always runs GC
+B. Never runs GC
+C. May or may not run GC
+D. Crashes JVM
+
+Ans: C
+
+30. JNI stands for:
+
+A. Java Network Interface
+B. Java Native Interface
+C. Java New Interface
+D. Java Node Interface
+
+Ans: B
+
+31. A class is:
+
+A. Real entity
+B. Blueprint of object
+C. Dynamic memory
+D. Instance
+
+Ans: B
+
+32. Object is:
+
+A. Blueprint
+B. Static entity
+C. Runtime entity
+D. Dummy
+
+Ans: C
+
+33. A file can contain:
+
+A. Only one class
+B. Only one public class
+C. No public class
+D. Both B and C
+
+Ans: D
+
+34. File name must match class name if class is:
+
+A. Static
+B. Abstract
+C. Public
+D. Final
+
+Ans: C
+
+35. JDK consists of:
+
+A. JVM only
+B. JRE only
+C. JRE + Dev tools
+D. Compiler only
+
+Ans: C
+
+36. JRE consists of:
+
+A. JVM + Libraries
+B. Compiler + JVM
+C. JDK + JVM
+D. Tools only
+
+Ans: A
+
+37. JVM is responsible for:
+
+A. Writing code
+B. Compiling code
+C. Executing bytecode
+D. Packaging code
+
+Ans: C
+
+38. PATH is used for:
+
+A. Loading classes
+B. JVM execution
+C. Java tools like javac
+D. Packages
+
+Ans: C
+
+39. CLASSPATH is used by:
+
+A. Compiler only
+B. JVM only
+C. ClassLoaders
+D. OS
+
+Ans: C
+
+40. Java is strongly typed because:
+
+A. No pointers
+B. Strict type checking
+C. JVM verification
+D. Compilation
+
+Ans: B
+
+41. Which is NOT an identifier?
+
+A. total123
+B. _value
+C. $amount
+D. 123total
+
+Ans: D
+
+42. Java identifiers are:
+
+A. Case insensitive
+B. Case sensitive
+C. Numeric
+D. Fixed
+
+Ans: B
+
+43. Which is a reserved but unused keyword?
+
+A. const
+B. goto
+C. Both A and B
+D. enum
+
+Ans: C
+
+44. true, false, null are:
+
+A. Keywords
+B. Identifiers
+C. Literals
+D. Variables
+
+Ans: C
+
+45. Default value of int variable is:
+
+A. null
+B. 1
+C. 0
+D. Garbage
+
+Ans: C
+
+46. Size of int is:
+
+A. 2 bytes
+B. 4 bytes
+C. 8 bytes
+D. 1 byte
+
+Ans: B
+
+47. Wrapper class for int is:
+
+A. Int
+B. Integer
+C. int
+D. Long
+
+Ans: B
+
+48. Which literal is invalid?
+
+A. 10
+B. 010
+C. 0x10
+D. 0786
+
+Ans: D
+
+49. Default type of integer literal is:
+
+A. byte
+B. short
+C. int
+D. long
+
+Ans: C
+
+50. To specify long literal, suffix used is:
+
+A. f
+B. d
+C. l / L
+D. s
+
+Ans: C
+
+(Identifiers, Keywords, Access Modifiers, Data Types, Literals)
+
+51. Which characters are allowed in Java identifiers?
+
+A. A–Z, a–z only
+B. A–Z, a–z, 0–9
+C. A–Z, a–z, 0–9, $, _
+D. All special characters
+
+Ans: C
+
+52. Which identifier is valid?
+
+A. total#
+B. 1value
+C. _count
+D. @sum
+
+Ans: C
+
+53. Java keywords are:
+
+A. Case-insensitive
+B. Case-sensitive
+C. Uppercase only
+D. Lowercase only
+
+Ans: D
+
+54. Which is NOT a Java keyword?
+
+A. strictfp
+B. synchronized
+C. goto
+D. unsigned
+
+Ans: D
+
+55. Which keyword is used to inherit a class?
+
+A. implements
+B. extends
+C. inherit
+D. super
+
+Ans: B
+
+56. Multiple inheritance in Java is achieved using:
+
+A. Classes
+B. Abstract classes
+C. Interfaces
+D. Constructors
+
+Ans: C
+
+57. Which keyword is used to check runtime type?
+
+A. instanceof
+B. typeOf
+C. is
+D. new
+
+Ans: A
+
+58. Which access modifier has the widest scope?
+
+A. private
+B. protected
+C. default
+D. public
+
+Ans: D
+
+59. private members are accessible:
+
+A. Anywhere
+B. Within package
+C. Within subclass
+D. Within same class only
+
+Ans: D
+
+60. protected members are accessible:
+
+A. Same class only
+B. Same package only
+C. Same package + subclasses
+D. Anywhere
+
+Ans: C
+
+61. Default access modifier scope is:
+
+A. Class only
+B. Package only
+C. Subclass only
+D. Project wide
+
+Ans: B
+
+62. Which modifier is NOT allowed for local variables?
+
+A. final
+B. static
+C. default
+D. private
+
+Ans: B
+
+63. static variables are stored in:
+
+A. Heap
+B. Stack
+C. Method Area
+D. PC Register
+
+Ans: C
+
+64. Instance variables are stored in:
+
+A. Stack
+B. Heap
+C. Method Area
+D. Native stack
+
+Ans: B
+
+65. Default value of instance int variable is:
+
+A. garbage
+B. null
+C. 0
+D. undefined
+
+Ans: C
+
+66. Default value of boolean variable is:
+
+A. true
+B. false
+C. null
+D. 0
+
+Ans: B
+
+67. Size of byte data type is:
+
+A. 1 bit
+B. 8 bits
+C. 16 bits
+D. 32 bits
+
+Ans: B
+
+68. Range of byte is:
+
+A. –127 to 128
+B. –128 to 127
+C. 0 to 255
+D. –256 to 255
+
+Ans: B
+
+69. Which is NOT a primitive data type?
+
+A. int
+B. float
+C. String
+D. char
+
+Ans: C
+
+70. Default type of floating-point literal is:
+
+A. float
+B. double
+C. long
+D. int
+
+Ans: B
+
+71. Which declaration is invalid?
+
+A. float f = 10.5f;
+B. double d = 10;
+C. float f = 10.5;
+D. double d = 10.5;
+
+Ans: C
+
+72. Which suffix is used for float literal?
+
+A. d
+B. D
+C. f / F
+D. l
+
+Ans: C
+
+73. Which literal is hexadecimal?
+
+A. 077
+B. 0x10
+C. 1010
+D. 10H
+
+Ans: B
+
+74. Which octal literal is valid?
+
+A. 089
+B. 078
+C. 077
+D. 098
+
+Ans: C
+
+75. Which is invalid hexadecimal literal?
+
+A. 0xFace
+B. 0XBeef
+C. 0xBeer
+D. 0x10
+
+Ans: C
+
+76. char occupies:
+
+A. 1 byte
+B. 2 bytes
+C. 4 bytes
+D. Depends on OS
+
+Ans: B
+
+77. Unicode representation starts with:
+
+A. \x
+B. \n
+C. \u
+D. \d
+
+Ans: C
+
+78. Which escape character represents new line?
+
+A. \t
+B. \b
+C. \n
+D. \r
+
+Ans: C
+
+79. Which literal represents absence of object?
+
+A. 0
+B. void
+C. null
+D. empty
+
+Ans: C
+
+80. null can be assigned to:
+
+A. int
+B. boolean
+C. Object reference
+D. char
+
+Ans: C
+
+81. boolean literal values are:
+
+A. 0 and 1
+B. yes and no
+C. true and false
+D. on and off
+
+Ans: C
+
+82. Java allows implicit narrowing for:
+
+A. int to byte
+B. float to int
+C. int literal within range to byte
+D. double to float
+
+Ans: C
+
+83. Which statement is true?
+
+A. Java supports unsigned int
+B. Java supports pointers
+C. Java is strongly typed
+D. Java allows implicit casting always
+
+Ans: C
+
+84. Which wrapper class belongs to char?
+
+A. Char
+B. CharWrapper
+C. Character
+D. String
+
+Ans: C
+
+85. Which keyword prevents overriding?
+
+A. static
+B. abstract
+C. final
+D. private
+
+Ans: C
+
+86. transient keyword is used with:
+
+A. Methods
+B. Classes
+C. Variables
+D. Constructors
+
+Ans: C
+
+87. volatile keyword ensures:
+
+A. Serialization
+B. Thread safety
+C. Visibility across threads
+D. Atomicity
+
+Ans: C
+
+88. strictfp ensures:
+
+A. Faster execution
+B. Security
+C. Floating-point consistency
+D. Memory optimization
+
+Ans: C
+
+89. Which cannot be declared static?
+
+A. Variables
+B. Methods
+C. Blocks
+D. Constructors
+
+Ans: D
+
+90. Which modifier is allowed for interfaces?
+
+A. private
+B. protected
+C. public
+D. transient
+
+Ans: C
+
+91. abstract class:
+
+A. Must have abstract method
+B. Cannot have constructors
+C. Cannot be instantiated
+D. Cannot have variables
+
+Ans: C
+
+92. final variable means:
+
+A. Value can change
+B. Value fixed
+C. Scope limited
+D. Garbage collected
+
+Ans: B
+
+93. Which keyword throws exception explicitly?
+
+A. throws
+B. throw
+C. catch
+D. finally
+
+Ans: B
+
+94. throws keyword is used in:
+
+A. try block
+B. catch block
+C. method declaration
+D. finally block
+
+Ans: C
+
+95. finally block executes:
+
+A. Only if exception occurs
+B. Only if no exception
+C. Always
+D. Never
+
+Ans: C
+
+96. Which exception must be declared?
+
+A. RuntimeException
+B. Error
+C. Checked Exception
+D. ArithmeticException
+
+Ans: C
+
+97. Which keyword stops loop execution?
+
+A. continue
+B. break
+C. return
+D. stop
+
+Ans: B
+
+98. Which loop executes at least once?
+
+A. for
+B. while
+C. do-while
+D. enhanced for
+
+Ans: C
+
+99. enhanced for loop works with:
+
+A. int only
+B. Arrays & Iterable
+C. Objects only
+D. Maps only
+
+Ans: B
+
+100. switch statement supports:
+
+A. String
+B. int
+C. enum
+D. All above
+
+Ans: D
+
+(Arrays, Variables, Var-args, main method)
+
+101. Array index in Java starts from:
+
+A. 1
+B. 0
+C. –1
+D. Depends on OS
+
+Ans: B
+
+102. Default value of int array elements:
+
+A. null
+B. 1
+C. 0
+D. Garbage
+
+Ans: C
+
+103. Length of array is accessed using:
+
+A. size()
+B. length()
+C. length
+D. getLength()
+
+Ans: C
+
+104. Which is correct?
+
+A. int a[5];
+B. int[] a = new int[5];
+C. int a = new int[5];
+D. array int a;
+
+Ans: B
+
+105. Multidimensional arrays in Java are:
+
+A. Continuous memory
+B. Arrays of arrays
+C. Pointers
+D. Fixed size
+
+Ans: B
+
+106. Jagged arrays allow:
+
+A. Same row size
+B. Different row sizes
+C. Fixed columns
+D. No rows
+
+Ans: B
+
+107. 3D array is:
+
+A. Array of arrays
+B. Array of 2D arrays
+C. Array of objects
+D. Invalid
+
+Ans: B
+
+108. Which loop is best for arrays?
+
+A. while
+B. do-while
+C. for
+D. for-each
+
+Ans: D
+
+109. Instance variables are created:
+
+A. At class loading
+B. At object creation
+C. At method call
+D. At JVM startup
+
+Ans: B
+
+110. Static variables are created:
+
+A. At object creation
+B. At class loading
+C. At method execution
+D. At GC
+
+Ans: B
+
+111. Local variables scope is:
+
+A. Class
+B. Object
+C. Method/block
+D. Package
+
+Ans: C
+
+112. JVM provides default values for:
+
+A. Local variables
+B. Static variables
+C. Method parameters
+D. Block variables
+
+Ans: B
+
+113. Which variable must be initialized?
+
+A. Instance
+B. Static
+C. Local
+D. Final
+
+Ans: C
+
+114. Var-args introduced in Java:
+
+A. 1.3
+B. 1.4
+C. 1.5
+D. 1.6
+
+Ans: C
+
+115. Var-args internally treated as:
+
+A. Object
+B. List
+C. Array
+D. Collection
+
+Ans: C
+
+116. Which is valid var-arg declaration?
+
+A. m1(int x…)
+B. m1(int… x)
+C. m1(…int x)
+D. m1(int x, …y)
+
+Ans: B
+
+117. Var-arg parameter must be:
+
+A. First
+B. Middle
+C. Last
+D. Anywhere
+
+Ans: C
+
+118. How many var-args allowed per method?
+
+A. Zero
+B. One
+C. Two
+D. Any
+
+Ans: B
+
+119. Which gets lowest priority?
+
+A. Overloaded
+B. Overridden
+C. Var-arg
+D. Abstract
+
+Ans: C
+
+120. main() method is checked by:
+
+A. Compiler
+B. JVM
+C. OS
+D. JRE
+
+Ans: B
+
+121. main() must be:
+
+A. public
+B. static
+C. void
+D. All
+
+Ans: D
+
+122. JVM searches main() with:
+
+A. int[]
+B. Object[]
+C. String[]
+D. char[]
+
+Ans: C
+
+123. main() return type must be:
+
+A. int
+B. void
+C. String
+D. Object
+
+Ans: B
+
+124. main() can be overloaded?
+
+A. Yes
+B. No
+C. Sometimes
+D. JVM decides
+
+Ans: A
+
+125. JVM calls which main?
+
+A. Any
+B. Overloaded
+C. String[] args
+D. No-arg
+
+Ans: C
+
+126. If main() not found:
+
+A. Compile error
+B. Runtime error
+C. Logical error
+D. Warning
+
+Ans: B
+
+127. Command line arguments are:
+
+A. int
+B. char
+C. String
+D. Object
+
+Ans: C
+
+128. args.length gives:
+
+A. Number of classes
+B. Number of arguments
+C. Size of JVM
+D. Memory size
+
+Ans: B
+
+129. main() can be final?
+
+A. No
+B. Yes
+C. Only static
+D. Only public
+
+Ans: B
+
+130. main() can be synchronized?
+
+A. Yes
+B. No
+C. Sometimes
+D. Only in Java 8
+
+Ans: A
+
+131. main() is:
+
+A. Constructor
+B. Special method
+C. Normal static method
+D. Abstract
+
+Ans: C
+
+132. Inheritance applies to main():
+
+A. No
+B. Yes
+C. Sometimes
+D. Only interfaces
+
+Ans: B
+
+133. Overriding main() is:
+
+A. True overriding
+B. Method hiding
+C. Not allowed
+D. Compile error
+
+Ans: B
+
+134. Constructor name must be:
+
+A. Any
+B. Same as class
+C. main
+D. Object
+
+Ans: B
+
+135. Constructor has return type?
+
+A. Yes
+B. No
+C. void
+D. Object
+
+Ans: B
+
+136. Default constructor is provided by:
+
+A. JVM
+B. Compiler
+C. JRE
+D. Programmer
+
+Ans: B
+
+137. Constructor chaining uses:
+
+A. super
+B. this
+C. new
+D. static
+
+Ans: B
+
+138. Constructor call must be:
+
+A. Anywhere
+B. Last statement
+C. First statement
+D. Optional
+
+Ans: C
+
+139. Private constructor is used for:
+
+A. Inheritance
+B. Abstraction
+C. Singleton
+D. Polymorphism
+
+Ans: C
+
+140. Constructor can be:
+
+A. static
+B. final
+C. private
+D. abstract
+
+Ans: C
+
+141. Instance block executes:
+
+A. Before constructor
+B. After constructor
+C. After main
+D. Only once
+
+Ans: A
+
+142. Static block executes:
+
+A. At object creation
+B. At class loading
+C. At method call
+D. At GC
+
+Ans: B
+
+143. Multiple static blocks execute:
+
+A. Random
+B. Reverse order
+C. Top to bottom
+D. Bottom to top
+
+Ans: C
+
+144. Coding standard for class name:
+
+A. lowercase
+B. uppercase
+C. CamelCase
+D. snake_case
+
+Ans: C
+
+145. Method names should be:
+
+A. Uppercase
+B. lowercase camelCase
+C. snake_case
+D. Any
+
+Ans: B
+
+146. Package names should be:
+
+A. Uppercase
+B. Lowercase
+C. CamelCase
+D. Mixed
+
+Ans: B
+
+147. Multiple public classes in one file:
+
+A. Allowed
+B. Not allowed
+C. JVM decides
+D. OS decides
+
+Ans: B
+
+148. import java.util.* is:
+
+A. Explicit
+B. Implicit
+C. Static
+D. Invalid
+
+Ans: B
+
+149. Explicit import improves:
+
+A. Performance
+B. Readability
+C. Compilation speed
+D. Memory
+
+Ans: B
+
+150. Running a class without main():
+
+A. Compiles
+B. Runs
+C. Runtime error
+D. Silent exit
+
+Ans: C
+
+✅ PART 4 — MCQs (151–220+)
+
+(JVM internals, Tricky & Screening Level)
+
+151. JVM memory areas count is:
+
+A. 3
+B. 4
+C. 5
+D. 6
+
+Ans: C
+
+152. Heap and Method area are:
+
+A. Thread safe
+B. Shared
+C. Local
+D. Temporary
+
+Ans: B
+
+153. Stack overflow occurs due to:
+
+A. Heap full
+B. Too many method calls
+C. GC failure
+D. Class loading
+
+Ans: B
+
+154. OutOfMemoryError occurs in:
+
+A. Stack
+B. Heap
+C. PC Register
+D. Native Stack
+
+Ans: B
+
+155. Bytecode verifier runs during:
+
+A. Loading
+B. Linking
+C. Execution
+D. GC
+
+Ans: B
+
+156. Symbolic references resolved during:
+
+A. Verify
+B. Prepare
+C. Resolve
+D. Initialize
+
+Ans: C
+
+157. JVM instruction pointer stored in:
+
+A. Heap
+B. Stack
+C. PC Register
+D. Method Area
+
+Ans: C
+
+158. Which is NOT JVM component?
+
+A. ClassLoader
+B. Execution Engine
+C. JIT
+D. Compiler
+
+Ans: D
+
+159. JIT compiles:
+
+A. Source code
+B. Bytecode
+C. Native code
+D. JVM code
+
+Ans: B
+
+160. Profiler identifies:
+
+A. Dead code
+B. Hotspots
+C. Threads
+D. Memory leaks
+
+Ans: B
+
+161. GC works on:
+
+A. Classes
+B. Methods
+C. Objects
+D. Threads
+
+Ans: C
+
+162. finalize() is called by:
+
+A. Programmer
+B. JVM
+C. Compiler
+D. OS
+
+Ans: B
+
+163. finalize() is guaranteed?
+
+A. Yes
+B. No
+C. Sometimes
+D. Always
+
+Ans: B
+
+164. ClassLoader follows:
+
+A. FIFO
+B. LIFO
+C. Delegation model
+D. Random
+
+Ans: C
+
+165. Application ClassLoader loads:
+
+A. rt.jar
+B. ext classes
+C. User classes
+D. JVM classes
+
+Ans: C
+
+166. Which cannot be synchronized?
+
+A. Method
+B. Block
+C. Variable
+D. Static method
+
+Ans: C
+
+167. synchronized static method locks:
+
+A. Object
+B. Class
+C. Thread
+D. JVM
+
+Ans: B
+
+168. Volatile does NOT guarantee:
+
+A. Visibility
+B. Atomicity
+C. Ordering
+D. Consistency
+
+Ans: B
+
+169. transient fields are:
+
+A. Serialized
+B. Ignored in serialization
+C. Static
+D. Final
+
+Ans: B
+
+170. Serializable interface is:
+
+A. Abstract
+B. Marker
+C. Functional
+D. Cloneable
+
+Ans: B
+
+171. Which exception is unchecked?
+
+A. IOException
+B. SQLException
+C. NullPointerException
+D. ClassNotFoundException
+
+Ans: C
+
+172. try block must be followed by:
+
+A. catch only
+B. finally only
+C. catch or finally
+D. nothing
+
+Ans: C
+
+173. One try block can have:
+
+A. One catch
+B. Two catch
+C. Multiple catch
+D. None
+
+Ans: C
+
+174. catch blocks execute:
+
+A. Sequentially
+B. Random
+C. First matching
+D. All
+
+Ans: C
+
+175. Order of catch blocks should be:
+
+A. Child to parent
+B. Parent to child
+C. Any
+D. JVM decides
+
+Ans: A
+
+176. Which statement is true?
+
+A. finally may not execute
+B. finally always executes
+C. finally executes only if exception
+D. finally executes only without exception
+
+Ans: B
+
+177. return inside try:
+
+A. Skips finally
+B. Executes finally
+C. Causes error
+D. JVM stops
+
+Ans: B
+
+178. break in switch exits:
+
+A. if
+B. loop only
+C. switch
+D. method
+
+Ans: C
+
+179. continue skips:
+
+A. Loop
+B. Current iteration
+C. Method
+D. Class
+
+Ans: B
+
+180. enum extends:
+
+A. Object
+B. Enum
+C. Class
+D. Interface
+
+Ans: B
+
+181. Assertions enabled using:
+
+A. javac
+B. java
+C. -ea
+D. -cp
+
+Ans: C
+
+182. assert keyword used for:
+
+A. Error handling
+B. Debugging
+C. Looping
+D. Exception
+
+Ans: B
+
+183. Which collection allows duplicates?
+
+A. Set
+B. Map
+C. List
+D. Queue
+
+Ans: C
+
+184. Which is NOT true?
+
+A. Java is portable
+B. Java is secure
+C. Java uses pointers
+D. Java is multithreaded
+
+Ans: C
+
+185. Thread creation methods:
+
+A. 1
+B. 2
+C. 3
+D. 4
+
+Ans: B
+
+186. Thread memory is shared except:
+
+A. Heap
+B. Method Area
+C. Stack
+D. Static
+
+Ans: C
+
+187. Deadlock occurs due to:
+
+A. GC
+B. Circular waiting
+C. JIT
+D. Exception
+
+Ans: B
+
+188. JVM exits when:
+
+A. main ends
+B. Non-daemon threads end
+C. GC runs
+D. Exception occurs
+
+Ans: B
+
+189. Daemon thread example:
+
+A. main
+B. GC
+C. user thread
+D. worker
+
+Ans: B
+
+190. finalize() belongs to:
+
+A. Thread
+B. Object
+C. JVM
+D. ClassLoader
+
+Ans: B
+
+191. String objects are:
+
+A. Mutable
+B. Immutable
+C. Dynamic
+D. Volatile
+
+Ans: B
+
+192. String literals stored in:
+
+A. Heap
+B. Stack
+C. SCP
+D. Method Area
+
+Ans: C
+
+193. new String("abc") creates:
+
+A. 0 objects
+B. 1 object
+C. 2 objects
+D. 3 objects
+
+Ans: C
+
+194. == compares:
+
+A. Values
+B. References
+C. Content
+D. Length
+
+Ans: B
+
+195. equals() compares:
+
+A. Reference
+B. Hashcode
+C. Content
+D. Address
+
+Ans: C
+
+196. StringBuilder is:
+
+A. Immutable
+B. Thread-safe
+C. Mutable
+D. Final
+
+Ans: C
+
+197. StringBuffer is:
+
+A. Non-synchronized
+B. Synchronized
+C. Immutable
+D. Final
+
+Ans: B
+
+198. HashMap allows:
+
+A. Duplicate keys
+B. One null key
+C. Multiple null keys
+D. No null
+
+Ans: B
+
+199. TreeSet stores:
+
+A. Insertion order
+B. Sorted order
+C. Random order
+D. Reverse order
+
+Ans: B
+
+200. Comparable used for:
+
+A. Sorting objects
+B. Searching
+C. Hashing
+D. Iteration
+
+Ans: A
+
+201–220 (EXTRA – Screening bonus)
+
+JVM is platform dependent but Java is platform independent → True
+
+Bytecode is same for all OS → True
+
+Every class extends Object → True
+
+Local variables stored in heap → False
+
+Static block executes once → True
+
+Multiple inheritance via class → False
+
+final class can’t be inherited → True
+
+abstract method has body → False
+
+Interface variables are public static final → True
+
+JVM can exist without JRE → False
+
+JRE can exist without JVM → False
+
+Compile time polymorphism = overloading → True
+
+Runtime polymorphism = overriding → True
+
+Method overloading depends on return type → False
+
+GC deletes referenced objects → False
+
+Stack is shared among threads → False
+
+Heap is shared among threads → True
+
+PC register is per thread → True
+
+Native methods written in C/C++ → True
+
+Java supports operator overloading → False
+
+🟢 Java Basics & History (1–20)
+
+Java was developed by
+A) Oracle
+B) Microsoft
+C) James Gosling
+D) IBM
+✅ C
+
+First public Java version released in
+A) 1991
+B) 1993
+C) 1995
+D) 1997
+✅ C
+
+WORA means
+A) Write Once Read Anywhere
+B) Write Once Run Anywhere
+C) Work Once Run Anywhere
+D) Write Once Run Always
+✅ B
+
+Java is platform independent because of
+A) JDK
+B) JRE
+C) Bytecode
+D) OS
+✅ C
+
+Java bytecode runs on
+A) OS
+B) CPU
+C) JVM
+D) JRE
+✅ C
+
+Java is robust mainly due to
+A) Macros
+B) Pointers
+C) Garbage Collection
+D) Templates
+✅ C
+
+Which feature Java does NOT support?
+A) OOP
+B) Multiple inheritance with classes
+C) Multithreading
+D) Dynamic loading
+✅ B
+
+Automatic memory management is done by
+A) Compiler
+B) OS
+C) JVM
+D) JDK
+✅ C
+
+Java supports multithreading because
+A) Threads share memory
+B) Threads are heavy
+C) Each thread has separate heap
+D) Threads are OS-level
+✅ A
+
+Java programs are secure because
+A) No pointers
+B) Bytecode verification
+C) Sandbox execution
+D) All of the above
+✅ D
+
+Java is called dynamic because
+A) Uses JIT
+B) Supports dynamic loading
+C) Uses bytecode
+D) Uses interpreter
+✅ B
+
+ClassLoader is part of
+A) JVM
+B) JDK
+C) Compiler
+D) OS
+✅ A
+
+Security Manager controls
+A) Threads
+B) Memory
+C) Resource access
+D) Compilation
+✅ C
+
+Bytecode is
+A) OS dependent
+B) CPU dependent
+C) Platform independent
+D) Executable code
+✅ C
+
+Executable code is
+A) Platform independent
+B) JVM dependent
+C) OS dependent
+D) Bytecode
+✅ C
+
+Java interpreter executes
+A) Source code
+B) Bytecode
+C) Machine code
+D) Assembly
+✅ B
+
+Compilation produces
+A) .exe
+B) .obj
+C) .class
+D) .jar
+✅ C
+
+Interpretation happens at
+A) Compile time
+B) Runtime
+C) Load time
+D) Link time
+✅ B
+
+Java compiler command is
+A) java
+B) javap
+C) javac
+D) javadoc
+✅ C
+
+Java runtime command is
+A) javac
+B) java
+C) jvm
+D) jar
+✅ B
+
+🟢 Static vs Dynamic Loading (21–30)
+
+Static loading happens
+A) At runtime
+B) Before execution
+C) On demand
+D) During GC
+✅ B
+
+Dynamic loading happens
+A) Before execution
+B) At compile time
+C) At runtime
+D) At link time
+✅ C
+
+C language follows
+A) Dynamic loading
+B) Static loading
+C) Hybrid loading
+D) Lazy loading
+✅ B
+
+Java follows
+A) Static loading
+B) Dynamic loading
+C) Manual loading
+D) No loading
+✅ B
+
+Dynamic loading reduces
+A) Performance
+B) Flexibility
+C) Memory usage
+D) Overhead
+✅ D
+
+Static loading increases
+A) Speed
+B) Complexity
+C) Flexibility
+D) Security
+✅ B
+
+JVM loads classes
+A) At compile time
+B) At runtime
+C) At installation
+D) At shutdown
+✅ B
+
+Object creation triggers
+A) GC
+B) Dynamic loading
+C) Static loading
+D) Linking
+✅ B
+
+Dynamic loading supports
+A) Modularity
+B) Polymorphism
+C) Abstraction
+D) Encapsulation
+✅ A
+
+Static loading example language
+A) Java
+B) Python
+C) C
+D) JavaScript
+✅ C
+
+🟢 JVM Architecture (31–70)
+
+JVM consists of
+A) Compiler only
+B) Runtime environment
+C) Collection of programs
+D) OS
+✅ C
+
+JVM is called virtual because
+A) It uses VM
+B) It is imaginary
+C) It is a running program
+D) It uses virtualization
+✅ C
+
+JVM main responsibility
+A) Write code
+B) Compile code
+C) Execute bytecode
+D) Debug code
+✅ C
+
+ClassLoader loads classes
+A) At compile time
+B) At runtime
+C) At install time
+D) At shutdown
+✅ B
+
+Bootstrap ClassLoader loads
+A) Application classes
+B) ext classes
+C) rt.jar
+D) User classes
+✅ C
+
+Highest priority ClassLoader
+A) Application
+B) Extension
+C) Bootstrap
+D) Custom
+✅ C
+
+Extension ClassLoader loads from
+A) bin
+B) ext folder
+C) classpath
+D) lib/src
+✅ B
+
+Application ClassLoader loads
+A) rt.jar
+B) ext
+C) User classes
+D) JVM classes
+✅ C
+
+Delegation Hierarchy means
+A) Parent first
+B) Child first
+C) Random
+D) Parallel
+✅ A
+
+Linking phase includes
+A) Loading
+B) Verify
+C) Resolve
+D) All
+✅ D
+
+Bytecode verification happens in
+A) Loading
+B) Linking
+C) Initialization
+D) Execution
+✅ B
+
+Static variables get memory in
+A) Loading
+B) Verify
+C) Prepare
+D) Resolve
+✅ C
+
+Static blocks execute in
+A) Prepare
+B) Resolve
+C) Initialization
+D) Execution
+✅ C
+
+Method Area stores
+A) Objects
+B) Instance variables
+C) Class data
+D) Local variables
+✅ C
+
+Heap stores
+A) Class info
+B) Static variables
+C) Objects
+D) Methods
+✅ C
+
+Heap is
+A) Thread safe
+B) Shared
+C) Local
+D) Private
+✅ B
+
+Stack memory is
+A) Shared
+B) Thread safe
+C) Common
+D) Global
+✅ B
+
+Stack frame created for
+A) Object
+B) Thread
+C) Method call
+D) Class
+✅ C
+
+Local variables stored in
+A) Heap
+B) Method area
+C) Stack
+D) PC register
+✅ C
+
+Operand stack used for
+A) Variables
+B) Instructions
+C) Intermediate results
+D) Objects
+✅ C
+
+Frame data stores
+A) Bytecode
+B) Catch info
+C) Objects
+D) Variables
+✅ B
+
+PC Register stores
+A) Object address
+B) Current instruction
+C) Next instruction
+D) Method name
+✅ C
+
+Native methods stored in
+A) Heap
+B) Stack
+C) Native stack
+D) Method area
+✅ C
+
+Interpreter executes
+A) Faster
+B) Slower
+C) Native code
+D) Source code
+✅ B
+
+JIT improves performance by
+A) Interpretation
+B) Native compilation
+C) Caching
+D) Threading
+✅ B
+
+Profiler identifies
+A) Bugs
+B) Memory leaks
+C) Hotspots
+D) Threads
+✅ C
+
+GC removes
+A) Classes
+B) Methods
+C) Unused objects
+D) Variables
+✅ C
+
+System.gc()
+A) Forces GC
+B) Guarantees GC
+C) Requests GC
+D) Disables GC
+✅ C
+
+JNI allows
+A) Java to Java calls
+B) Java to native calls
+C) Native to JVM
+D) JVM to OS
+✅ B
+
+Native libraries written in
+A) Java
+B) Bytecode
+C) C/C++
+D) Python
+✅ C
+
+JVM is part of
+A) JDK only
+B) JRE only
+C) Both
+D) None
+✅ C
+
+JVM is OS dependent
+A) True
+B) False
+✅ A
+
+Bytecode is OS dependent
+A) True
+B) False
+✅ B
+
+Each JVM has
+A) Multiple heaps
+B) One heap
+C) Multiple stacks
+D) Both B and C
+✅ D
+
+Method area is
+A) Thread safe
+B) Shared
+C) Local
+D) Private
+✅ B
+
+Stack overflow occurs due to
+A) Heap full
+B) Infinite recursion
+C) GC failure
+D) Thread deadlock
+✅ B
+
+OutOfMemoryError relates to
+A) Stack
+B) Heap
+C) PC
+D) Method area
+✅ B
+
+JVM loads classes
+A) Once
+B) Every time
+C) On demand
+D) At startup
+✅ C
+
+Execution Engine includes
+A) Interpreter
+B) JIT
+C) GC
+D) All
+✅ D
+
+JVM architecture is
+A) Fixed
+B) Flexible
+C) Same across OS
+D) Platform independent
+✅ B
+
+🟢 Identifiers & Keywords (71–100)
+
+Valid identifier
+A) 123abc
+B) _abc
+C) abc#
+D) abc@
+✅ B
+
+Identifiers can contain
+A) $
+B) _
+C) Digits
+D) All
+✅ D
+
+Identifiers cannot start with
+A) Letter
+B) _
+C) $
+D) Digit
+✅ D
+
+Java is case sensitive
+A) Yes
+B) No
+✅ A
+
+Keywords can be identifiers
+A) Yes
+B) No
+✅ B
+
+const and goto are
+A) Used keywords
+B) Reserved keywords
+C) Identifiers
+D) Literals
+✅ B
+
+true is
+A) Keyword
+B) Identifier
+C) Literal
+D) Variable
+✅ C
+
+null is
+A) Object
+B) Keyword
+C) Literal
+D) Variable
+✅ C
+
+Total keywords in Java
+A) 48
+B) 50
+C) 52
+D) 54
+✅ C
+
+static is
+A) Access modifier
+B) Non-access modifier
+C) Keyword
+D) Both B and C
+✅ D
+
+volatile used with
+A) Methods
+B) Classes
+C) Variables
+D) Constructors
+✅ C
+
+transient used in
+A) Serialization
+B) Threading
+C) GC
+D) Compilation
+✅ A
+
+strictfp controls
+A) Memory
+B) Threading
+C) Floating precision
+D) GC
+✅ C
+
+synchronized used for
+A) Security
+B) Performance
+C) Thread safety
+D) Compilation
+✅ C
+
+abstract class can be instantiated
+A) Yes
+B) No
+✅ B
+
+final method can be
+A) Overridden
+B) Inherited
+C) Hidden
+D) Overloaded
+✅ D
+
+final variable
+A) Can change
+B) Cannot change
+C) Optional
+D) Static only
+✅ B
+
+public scope is
+A) Package
+B) Class
+C) Anywhere
+D) Subclass
+✅ C
+
+protected scope
+A) Same class
+B) Same package
+C) Subclass outside package
+D) All
+✅ D
+
+default access scope
+A) Class only
+B) Package
+C) Subclass
+D) Global
+✅ B
+
+private members accessible in
+A) Package
+B) Subclass
+C) Same class
+D) Anywhere
+✅ C
+
+interface methods are
+A) private
+B) protected
+C) public
+D) default
+✅ C
+
+interface variables are
+A) final
+B) static
+C) public
+D) All
+✅ D
+
+instanceof returns
+A) int
+B) boolean
+C) Object
+D) Class
+✅ B
+
+new keyword creates
+A) Class
+B) Object
+C) Method
+D) Thread
+✅ B
+
+super used to access
+A) Current class
+B) Parent class
+C) Object
+D) Interface
+✅ B
+
+this refers to
+A) Class
+B) Object
+C) Method
+D) Constructor
+✅ B
+
+return used to
+A) Exit class
+B) Exit JVM
+C) Exit method
+D) Exit program
+✅ C
+
+native methods written in
+A) Java
+B) Bytecode
+C) C/C++
+D) Assembly
+✅ C
+
+enum introduced in
+A) 1.4
+B) 1.5
+C) 1.6
+D) 1.7
+✅ B
+
+🟢 Data Types & Variables (101–130)
+
+Java is
+A) Weakly typed
+B) Strongly typed
+C) Dynamically typed
+D) Untyped
+✅ B
+
+Size of byte is
+A) 1 bit
+B) 8 bits
+C) 16 bits
+D) 32 bits
+✅ B
+
+Range of byte is
+A) -127 to 128
+B) -128 to 127
+C) 0 to 255
+D) -256 to 255
+✅ B
+
+Size of short is
+A) 1 byte
+B) 2 bytes
+C) 4 bytes
+D) 8 bytes
+✅ B
+
+Size of char is
+A) 1 byte
+B) 2 bytes
+C) 4 bytes
+D) Platform dependent
+✅ B
+
+char follows
+A) ASCII
+B) Unicode
+C) EBCDIC
+D) Binary
+✅ B
+
+Size of boolean is
+A) 1 bit
+B) 1 byte
+C) JVM dependent
+D) Not defined
+✅ D
+
+Default value of boolean is
+A) true
+B) false
+C) null
+D) 0
+✅ B
+
+Default value of object reference
+A) 0
+B) false
+C) null
+D) Garbage
+✅ C
+
+Local variables must be
+A) Static
+B) Final
+C) Initialized
+D) Public
+✅ C
+
+Instance variables are stored in
+A) Stack
+B) Heap
+C) Method area
+D) PC register
+✅ B
+
+Static variables stored in
+A) Heap
+B) Stack
+C) Method area
+D) Native stack
+✅ C
+
+How many variables named a allowed in same method?
+A) 1
+B) 2
+C) Unlimited
+D) None
+✅ A
+
+Variable declared inside method is
+A) Instance
+B) Static
+C) Local
+D) Global
+✅ C
+
+Scope of local variable is
+A) Entire class
+B) Entire method
+C) Block only
+D) Package
+✅ C
+
+final local variable
+A) Can change
+B) Must be initialized
+C) Optional
+D) Static
+✅ B
+
+static variables are shared among
+A) Methods
+B) Objects
+C) Classes
+D) Threads
+✅ B
+
+Instance variables get memory during
+A) Class loading
+B) Object creation
+C) Method call
+D) Compilation
+✅ B
+
+static variables get memory during
+A) Object creation
+B) Method call
+C) Class loading
+D) Runtime execution
+✅ C
+
+Java supports global variables
+A) Yes
+B) No
+✅ B
+
+volatile variable stored in
+A) CPU cache
+B) Main memory
+C) Stack
+D) Heap only
+✅ B
+
+transient variables are
+A) Serialized
+B) Not serialized
+C) Final
+D) Static
+✅ B
+
+Variable declared with var (Java 10) is
+A) Dynamic
+B) Weak typed
+C) Compile time inferred
+D) Runtime inferred
+✅ C
+
+Variable shadowing occurs when
+A) Same name in different blocks
+B) Same name in same scope
+C) Same name in same method
+D) Same name in loop
+✅ A
+
+Static variables belong to
+A) Object
+B) Method
+C) Class
+D) Thread
+✅ C
+
+Instance variables are created per
+A) Class
+B) Method
+C) Object
+D) Thread
+✅ C
+
+Default value for reference variable is
+A) 0
+B) Empty
+C) null
+D) Undefined
+✅ C
+
+Primitive variables store
+A) Address
+B) Object
+C) Value
+D) Reference
+✅ C
+
+Reference variables store
+A) Value
+B) Object
+C) Address
+D) Method
+✅ C
+
+Java supports pass by
+A) Value
+B) Reference
+C) Both
+D) None
+✅ A
+
+🟢 Literals & Type Casting (131–150)
+
+Default type of integer literal
+A) byte
+B) short
+C) int
+D) long
+✅ C
+
+Default type of floating literal
+A) float
+B) double
+C) long
+D) int
+✅ B
+
+float literal suffix
+A) d
+B) l
+C) f
+D) s
+✅ C
+
+long literal suffix
+A) f
+B) d
+C) l
+D) b
+✅ C
+
+Octal literal starts with
+A) 0x
+B) 0
+C) #
+D) 0b
+✅ B
+
+Hexadecimal literal starts with
+A) 0
+B) 0x
+C) #
+D) h
+✅ B
+
+Binary literal starts with
+A) 0x
+B) 0
+C) 0b
+D) 1b
+✅ C
+
+Invalid literal
+A) 10
+B) 010
+C) 0x10
+D) 089
+✅ D
+
+char literal stored as
+A) ASCII
+B) Unicode value
+C) Binary
+D) String
+✅ B
+
+Narrowing conversion requires
+A) Compiler
+B) JVM
+C) Explicit cast
+D) Implicit cast
+✅ C
+
+Widening conversion is
+A) Unsafe
+B) Explicit
+C) Implicit
+D) Manual
+✅ C
+
+byte → int is
+A) Narrowing
+B) Widening
+C) Invalid
+D) Runtime error
+✅ B
+
+double → float is
+A) Widening
+B) Narrowing
+C) Invalid
+D) Auto
+✅ B
+
+Type casting checked at
+A) Compile time
+B) Runtime
+C) Both
+D) JVM startup
+✅ C
+
+boolean can be cast to
+A) int
+B) char
+C) double
+D) None
+✅ D
+
+char → int is
+A) Invalid
+B) Narrowing
+C) Widening
+D) Error
+✅ C
+
+int → byte causes
+A) Compile error
+B) Runtime error
+C) Data loss
+D) No issue
+✅ C
+
+String literal stored in
+A) Heap
+B) Stack
+C) SCP
+D) Method area
+✅ C
+
+SCP stands for
+A) String Constant Pool
+B) Static Constant Pool
+C) Source Code Pool
+D) System Cache Pool
+✅ A
+
+String created using new stored in
+A) SCP
+B) Heap
+C) Stack
+D) Method area
+✅ B
+
+🟢 Arrays (151–180)
+
+Array is
+A) Primitive
+B) Object
+C) Method
+D) Keyword
+✅ B
+
+Array size is
+A) Dynamic
+B) Fixed
+C) Flexible
+D) Optional
+✅ B
+
+Array index starts from
+A) 1
+B) 0
+C) -1
+D) Any
+✅ B
+
+Default value of int array element
+A) null
+B) 1
+C) 0
+D) Garbage
+✅ C
+
+Default value of object array element
+A) 0
+B) false
+C) null
+D) Empty
+✅ C
+
+2D array is
+A) Matrix
+B) Array of arrays
+C) Single block
+D) Primitive
+✅ B
+
+Jagged array means
+A) Same size rows
+B) Different size rows
+C) Fixed rows
+D) Dynamic columns
+✅ B
+
+Array stored in
+A) Stack
+B) Heap
+C) Method area
+D) PC register
+✅ B
+
+Length of array obtained by
+A) length()
+B) size()
+C) length
+D) getLength()
+✅ C
+
+ArrayIndexOutOfBoundsException is
+A) Compile time
+B) Runtime
+C) Error
+D) Warning
+✅ B
+
+Negative array size causes
+A) Compile error
+B) Runtime exception
+C) Warning
+D) GC
+✅ B
+
+new int[0] is
+A) Invalid
+B) Runtime error
+C) Valid
+D) Compile error
+✅ C
+
+new int[-1] causes
+A) Compile error
+B) Runtime error
+C) Valid
+D) Warning
+✅ B
+
+Arrays can store
+A) Only primitives
+B) Only objects
+C) Both
+D) None
+✅ C
+
+Multidimensional arrays are
+A) Continuous
+B) Discontinuous
+C) Linear
+D) Static
+✅ B
+
+For-each loop works on
+A) Arrays
+B) Collections
+C) Both
+D) None
+✅ C
+
+For-each cannot modify
+A) Value
+B) Index
+C) Object
+D) Reference
+✅ B
+
+Array declared but not initialized
+A) Compile error
+B) Runtime error
+C) Null reference
+D) Default values
+✅ C
+
+Array reference stored in
+A) Heap
+B) Stack
+C) Method area
+D) PC register
+✅ B
+
+Object array stores
+A) Objects
+B) References
+C) Values
+D) Methods
+✅ B
+
+Arrays are
+A) Mutable
+B) Immutable
+C) Final
+D) Static
+✅ A
+
+Length of array is
+A) Method
+B) Variable
+C) Constant
+D) Keyword
+✅ B
+
+Arrays can be passed to methods
+A) By value
+B) By reference
+C) By copy
+D) Not allowed
+✅ A
+
+Anonymous array created using
+A) {}
+B) new
+C) Both
+D) None
+✅ C
+
+Arrays belong to
+A) java.lang
+B) java.util
+C) java.io
+D) Default
+✅ A
+
+int[][] a = new int[3][] means
+A) Invalid
+B) Fixed columns
+C) Jagged
+D) Square matrix
+✅ C
+
+a.length for 2D array gives
+A) Rows
+B) Columns
+C) Elements
+D) Size
+✅ A
+
+a[0].length gives
+A) Rows
+B) Columns
+C) Total size
+D) Address
+✅ B
+
+Arrays support generics
+A) Yes
+B) No
+✅ B
+
+Arrays are type safe
+A) Yes
+B) No
+✅ A
+
+🟢 main() Method & Source File Rules (181–220)
+
+main method signature
+A) public static void main(String[] args)
+B) static public void main(String args[])
+C) Both
+D) None
+✅ C
+
+main method must be
+A) public
+B) static
+C) void
+D) All
+✅ D
+
+JVM looks for main at
+A) Compile time
+B) Runtime
+C) Load time
+D) Link time
+✅ B
+
+main can be overloaded
+A) Yes
+B) No
+✅ A
+
+JVM calls
+A) Any main
+B) Exact signature main
+C) First main
+D) Static block
+✅ B
+
+Return type of main must be
+A) int
+B) void
+C) String
+D) Object
+✅ B
+
+args array stores
+A) Input values
+B) Output values
+C) Objects
+D) Methods
+✅ A
+
+main method can be final
+A) Yes
+B) No
+✅ A
+
+main can be private
+A) Yes
+B) No
+✅ B
+
+static block executes
+A) After main
+B) Before main
+C) With main
+D) Never
+✅ B
+
+Multiple static blocks execute
+A) Random
+B) Bottom-up
+C) Top-down
+D) JVM decides
+✅ C
+
+Source file can contain
+A) One class only
+B) One public class
+C) Multiple classes
+D) Both B and C
+✅ D
+
+File name must match
+A) Any class
+B) First class
+C) Public class
+D) Last class
+✅ C
+
+If no public class, file name
+A) Must match class
+B) Anything
+C) Error
+D) JVM decides
+✅ B
+
+Package statement must be
+A) Anywhere
+B) Last line
+C) First line
+D) Optional but middle
+✅ C
+
+import statement comes
+A) Before package
+B) After package
+C) After class
+D) Anywhere
+✅ B
+
+Default package means
+A) No package statement
+B) java.lang
+C) java.util
+D) unnamed
+✅ A
+
+One source file can have
+A) One package
+B) Multiple packages
+C) No package
+D) Both A and C
+✅ D
+
+Order: package → import → class
+A) True
+B) False
+✅ A
+
+Compilation unit is
+A) Class
+B) Method
+C) Source file
+D) Package
+✅ C
+
+JVM starts execution from
+A) Static block
+B) main method
+C) First line
+D) Constructor
+✅ B
+
+Constructor is
+A) Method
+B) Block
+C) Special member
+D) Keyword
+✅ C
+
+Constructor name same as
+A) Method
+B) Class
+C) Object
+D) File
+✅ B
+
+Constructor return type
+A) void
+B) class name
+C) none
+D) Object
+✅ C
+
+Default constructor provided by
+A) Programmer
+B) Compiler
+C) JVM
+D) OS
+✅ B
+
+If constructor defined, default constructor
+A) Exists
+B) Not created
+✅ B
+
+Constructors can be overloaded
+A) Yes
+B) No
+✅ A
+
+Constructors can be static
+A) Yes
+B) No
+✅ B
+
+this() must be
+A) Anywhere
+B) Last statement
+C) First statement
+D) Optional
+✅ C
+
+super() called
+A) Explicitly only
+B) Implicitly
+C) Both
+D) Never
+✅ C
+
+If no super(), JVM calls
+A) Parameterized
+B) Object()
+C) null
+D) Error
+✅ B
+
+Constructor chaining happens using
+A) this
+B) super
+C) Both
+D) None
+✅ C
+
+Object class belongs to
+A) java.util
+B) java.io
+C) java.lang
+D) default
+✅ C
+
+Every class directly/indirectly extends
+A) String
+B) Class
+C) Object
+D) JVM
+✅ C
+
+finalize() called by
+A) Programmer
+B) JVM
+C) Compiler
+D) OS
+✅ B
+
+finalize() is used for
+A) Memory allocation
+B) Resource cleanup
+C) Threading
+D) Security
+✅ B
+
+finalize() execution is
+A) Guaranteed
+B) Not guaranteed
+C) Immediate
+D) Manual
+✅ B
+
+Object eligible for GC when
+A) Reference lost
+B) finalize called
+C) Program ends
+D) JVM ends
+✅ A
+
+JVM exits using
+A) exit()
+B) System.exit()
+C) Runtime.exit()
+D) quit()
+✅ B
+
+System.exit(0) means
+A) Error
+B) Normal termination
+C) Forced GC
+D) Exception
+✅ B

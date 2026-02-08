@@ -1,0 +1,359 @@
+/* Google font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg: #020617;
+  --bg-soft: #020617;
+  --card: #020617;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.18);
+  --accent-strong: #1d4ed8;
+  --text: #e5e7eb;
+  --text-soft: #9ca3af;
+  --border: #1f2937;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --shadow-lg: 0 18px 45px rgba(15, 23, 42, 0.9);
+  --transition: 160ms ease-out;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, #111827 0, #020617 55%, #000 100%);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+}
+
+/* Mobile-first: full-width card with safe padding */
+.app {
+  width: 100%;
+  max-width: 480px; /* feels like a phone */
+  margin: 16px auto;
+  background: radial-gradient(circle at top left, #111827 0, #020617 60%);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  padding: 16px 14px 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle border glow */
+.app::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 150deg,
+    rgba(59, 130, 246, 0.45),
+    transparent 22%,
+    rgba(34, 197, 94, 0.4),
+    transparent 60%,
+    rgba(248, 250, 252, 0.33)
+  );
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.app > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.app-subtitle {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+/* Controls: stacked on mobile */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: stretch;
+  margin-bottom: 12px;
+  padding: 10px 10px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.controls label {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.controls select {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(75, 85, 99, 0.9);
+  background: #020617;
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition),
+    background var(--transition), transform var(--transition);
+  appearance: none;
+}
+
+.controls select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.6);
+  transform: translateY(-1px);
+}
+
+/* Buttons: full-width on mobile */
+button {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #f9fafb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform var(--transition), box-shadow var(--transition),
+    filter var(--transition), background-position 120ms ease-out;
+  background-size: 150% 150%;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.6);
+  background-position: 100% 0;
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.9);
+}
+
+button:disabled {
+  cursor: default;
+  background: rgba(55, 65, 81, 0.9);
+  box-shadow: none;
+  color: rgba(156, 163, 175, 0.9);
+}
+
+/* Quiz container */
+#quizContainer {
+  margin-top: 10px;
+  padding: 12px 10px 10px;
+  border-radius: 16px;
+  background: radial-gradient(circle at top, #020617 0, #020617 70%);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+/* Status row */
+.status {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-soft);
+  margin-bottom: 8px;
+}
+
+.status span:first-child {
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+/* Question text */
+#questionText {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+/* Options: tap-friendly, full width */
+#optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.option {
+  position: relative;
+  padding: 9px 11px 9px 32px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  background: rgba(15, 23, 42, 0.98);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition),
+    box-shadow var(--transition), transform var(--transition),
+    color var(--transition);
+}
+
+.option::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.85);
+  background: radial-gradient(circle at 30% 30%, #1f2937, #020617);
+}
+
+.option:hover {
+  border-color: rgba(59, 130, 246, 0.85);
+  background: radial-gradient(circle at top left, #111827 0, #020617 70%);
+}
+
+/* Correct / wrong state */
+.option.correct {
+  border-color: rgba(34, 197, 94, 0.96);
+  background: radial-gradient(circle at top left, #022c22 0, #020617 65%);
+  color: #bbf7d0;
+}
+
+.option.correct::before {
+  border-color: transparent;
+  background: radial-gradient(circle, var(--success) 0, #16a34a 60%, #065f46);
+}
+
+.option.wrong {
+  border-color: rgba(248, 113, 113, 0.96);
+  background: radial-gradient(circle at top left, #450a0a 0, #020617 65%);
+  color: #fecaca;
+}
+
+.option.wrong::before {
+  border-color: transparent;
+  background: radial-gradient(circle, var(--danger) 0, #b91c1c 60%, #7f1d1d);
+}
+
+/* Next button: full width on mobile, right aligned on bigger screens */
+#nextBtn {
+  width: 100%;
+  margin-top: 4px;
+}
+
+/* Result card */
+#resultContainer {
+  margin-top: 12px;
+  padding: 12px 10px 10px;
+  border-radius: 16px;
+  background: radial-gradient(circle at top right, #020617 0, #020617 65%);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+#resultContainer h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+#scoreText {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+/* Generic hidden helper */
+.hidden {
+  display: none;
+}
+
+/* --- Larger screens tweaks --- */
+@media (min-width: 640px) {
+  body {
+    padding: 24px;
+  }
+
+  .app {
+    max-width: 860px;
+    padding: 22px 22px 18px;
+    margin: 24px auto;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .app-subtitle {
+    font-size: 13px;
+  }
+
+  .controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 999px;
+    padding-inline: 14px;
+  }
+
+  .controls select {
+    width: auto;
+    min-width: 190px;
+  }
+
+  #quizContainer,
+  #resultContainer {
+    padding: 16px 16px 14px;
+  }
+
+  #questionText {
+    font-size: 17px;
+  }
+
+  .status {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .option {
+    font-size: 14px;
+    padding-block: 10px;
+  }
+
+  #nextBtn {
+    width: auto;
+    margin-left: auto;
+    margin-top: 6px;
+  }
+}

@@ -1,0 +1,5012 @@
+[
+  {
+    "id": 1,
+    "topic": "General",
+    "question": "Java was originally developed by:",
+    "options": [
+      "Dennis Ritchie",
+      "James Gosling",
+      "Bjarne Stroustrup",
+      "Guido van Rossum"
+    ],
+    "answer": "James Gosling"
+  },
+  {
+    "id": 2,
+    "topic": "General",
+    "question": "Java 1.0 was released in:",
+    "options": [
+      "1991",
+      "1993",
+      "1995",
+      "1997"
+    ],
+    "answer": "1995"
+  },
+  {
+    "id": 3,
+    "topic": "General",
+    "question": "Sun Microsystems was acquired by Oracle in:",
+    "options": [
+      "2005",
+      "2008",
+      "2010",
+      "2012"
+    ],
+    "answer": "2010"
+  },
+  {
+    "id": 4,
+    "topic": "General",
+    "question": "WORA in Java stands for:",
+    "options": [
+      "Write Once Read Anywhere",
+      "Write Once Run Anywhere",
+      "Work Once Run Anywhere",
+      "Write Only Run Always"
+    ],
+    "answer": "Write Once Run Anywhere"
+  },
+  {
+    "id": 5,
+    "topic": "General",
+    "question": "Java achieves platform independence using:",
+    "options": [
+      "Compiler",
+      "Interpreter",
+      "Bytecode",
+      "JIT"
+    ],
+    "answer": "Bytecode"
+  },
+  {
+    "id": 6,
+    "topic": "General",
+    "question": "Java bytecode is executed by:",
+    "options": [
+      "JRE",
+      "JDK",
+      "JVM",
+      "OS"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 7,
+    "topic": "General",
+    "question": "Which is NOT a feature of Java?",
+    "options": [
+      "Object Oriented",
+      "Platform Independent",
+      "Pointer Arithmetic",
+      "Secure"
+    ],
+    "answer": "Pointer Arithmetic"
+  },
+  {
+    "id": 8,
+    "topic": "General",
+    "question": "Java is robust because of:",
+    "options": [
+      "Explicit pointers",
+      "Manual memory allocation",
+      "Strong memory management",
+      "Macros"
+    ],
+    "answer": "Strong memory management"
+  },
+  {
+    "id": 9,
+    "topic": "General",
+    "question": "Automatic garbage collection runs on:",
+    "options": [
+      "Compiler",
+      "OS",
+      "JVM",
+      "JDK"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 10,
+    "topic": "General",
+    "question": "Which feature allows Java to load classes at runtime?",
+    "options": [
+      "Static loading",
+      "Dynamic loading",
+      "Compilation",
+      "Linking"
+    ],
+    "answer": "Dynamic loading"
+  },
+  {
+    "id": 11,
+    "topic": "General",
+    "question": "JVM stands for:",
+    "options": [
+      "Java Visual Machine",
+      "Java Virtual Method",
+      "Java Virtual Machine",
+      "Java Verified Machine"
+    ],
+    "answer": "Java Virtual Machine"
+  },
+  {
+    "id": 12,
+    "topic": "General",
+    "question": "JVM is called “virtual” because:",
+    "options": [
+      "It uses virtual memory",
+      "It is imaginary hardware",
+      "It is a program under execution",
+      "It exists only online"
+    ],
+    "answer": "It is a program under execution"
+  },
+  {
+    "id": 13,
+    "topic": "General",
+    "question": "Which component loads class files?",
+    "options": [
+      "Execution Engine",
+      "Garbage Collector",
+      "ClassLoader",
+      "JIT Compiler"
+    ],
+    "answer": "ClassLoader"
+  },
+  {
+    "id": 14,
+    "topic": "General",
+    "question": "Which ClassLoader has the highest priority?",
+    "options": [
+      "Application",
+      "Extension",
+      "Bootstrap",
+      "Custom"
+    ],
+    "answer": "Bootstrap"
+  },
+  {
+    "id": 15,
+    "topic": "General",
+    "question": "Bootstrap ClassLoader loads classes from:",
+    "options": [
+      "ext folder",
+      "Application classpath",
+      "rt.jar",
+      "bin directory"
+    ],
+    "answer": "rt.jar"
+  },
+  {
+    "id": 16,
+    "topic": "General",
+    "question": "Which phase checks bytecode correctness?",
+    "options": [
+      "Loading",
+      "Linking – Verify",
+      "Initialization",
+      "Execution"
+    ],
+    "answer": "Linking – Verify"
+  },
+  {
+    "id": 17,
+    "topic": "General",
+    "question": "Static variables get memory during:",
+    "options": [
+      "Loading",
+      "Verification",
+      "Preparation",
+      "Initialization"
+    ],
+    "answer": "Preparation"
+  },
+  {
+    "id": 18,
+    "topic": "General",
+    "question": "Original values are assigned to static variables during:",
+    "options": [
+      "Loading",
+      "Linking",
+      "Initialization",
+      "Execution"
+    ],
+    "answer": "Initialization"
+  },
+  {
+    "id": 19,
+    "topic": "General",
+    "question": "Which memory area stores class-level data?",
+    "options": [
+      "Heap",
+      "Stack",
+      "Method Area",
+      "PC Register"
+    ],
+    "answer": "Method Area"
+  },
+  {
+    "id": 20,
+    "topic": "General",
+    "question": "Objects are stored in:",
+    "options": [
+      "Stack",
+      "Method Area",
+      "Heap",
+      "PC Register"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 21,
+    "topic": "General",
+    "question": "Stack memory is:",
+    "options": [
+      "Shared",
+      "Thread-safe",
+      "Common",
+      "Static"
+    ],
+    "answer": "Thread-safe"
+  },
+  {
+    "id": 22,
+    "topic": "General",
+    "question": "Each method call creates:",
+    "options": [
+      "Object",
+      "Heap block",
+      "Stack frame",
+      "Thread"
+    ],
+    "answer": "Stack frame"
+  },
+  {
+    "id": 23,
+    "topic": "General",
+    "question": "Which stack frame part stores local variables?",
+    "options": [
+      "Operand stack",
+      "Frame data",
+      "Local Variable Array",
+      "Method area"
+    ],
+    "answer": "Local Variable Array"
+  },
+  {
+    "id": 24,
+    "topic": "General",
+    "question": "PC Register stores:",
+    "options": [
+      "Object address",
+      "Next instruction address",
+      "Method name",
+      "Stack size"
+    ],
+    "answer": "Next instruction address"
+  },
+  {
+    "id": 25,
+    "topic": "General",
+    "question": "Native methods are stored in:",
+    "options": [
+      "Heap",
+      "Stack",
+      "Native Method Stack",
+      "Method Area"
+    ],
+    "answer": "Native Method Stack"
+  },
+  {
+    "id": 26,
+    "topic": "General",
+    "question": "Interpreter executes bytecode:",
+    "options": [
+      "Slowly",
+      "Once",
+      "Only compiled code",
+      "In background"
+    ],
+    "answer": "Slowly"
+  },
+  {
+    "id": 27,
+    "topic": "General",
+    "question": "JIT compiler improves performance by:",
+    "options": [
+      "Interpreting repeatedly",
+      "Converting bytecode to native code",
+      "Increasing memory",
+      "Removing GC"
+    ],
+    "answer": "Converting bytecode to native code"
+  },
+  {
+    "id": 28,
+    "topic": "General",
+    "question": "Garbage Collector removes:",
+    "options": [
+      "Classes",
+      "Threads",
+      "Unreferenced objects",
+      "Bytecode"
+    ],
+    "answer": "Unreferenced objects"
+  },
+  {
+    "id": 29,
+    "topic": "General",
+    "question": "Calling System.gc():",
+    "options": [
+      "Always runs GC",
+      "Never runs GC",
+      "May or may not run GC",
+      "Crashes JVM"
+    ],
+    "answer": "May or may not run GC"
+  },
+  {
+    "id": 30,
+    "topic": "General",
+    "question": "JNI stands for:",
+    "options": [
+      "Java Network Interface",
+      "Java Native Interface",
+      "Java New Interface",
+      "Java Node Interface"
+    ],
+    "answer": "Java Native Interface"
+  },
+  {
+    "id": 31,
+    "topic": "General",
+    "question": "A class is:",
+    "options": [
+      "Real entity",
+      "Blueprint of object",
+      "Dynamic memory",
+      "Instance"
+    ],
+    "answer": "Blueprint of object"
+  },
+  {
+    "id": 32,
+    "topic": "General",
+    "question": "Object is:",
+    "options": [
+      "Blueprint",
+      "Static entity",
+      "Runtime entity",
+      "Dummy"
+    ],
+    "answer": "Runtime entity"
+  },
+  {
+    "id": 33,
+    "topic": "General",
+    "question": "A file can contain:",
+    "options": [
+      "Only one class",
+      "Only one public class",
+      "No public class",
+      "Both B and C"
+    ],
+    "answer": "Both B and C"
+  },
+  {
+    "id": 34,
+    "topic": "General",
+    "question": "File name must match class name if class is:",
+    "options": [
+      "Static",
+      "Abstract",
+      "Public",
+      "Final"
+    ],
+    "answer": "Public"
+  },
+  {
+    "id": 35,
+    "topic": "General",
+    "question": "JDK consists of:",
+    "options": [
+      "JVM only",
+      "JRE only",
+      "JRE + Dev tools",
+      "Compiler only"
+    ],
+    "answer": "JRE + Dev tools"
+  },
+  {
+    "id": 36,
+    "topic": "General",
+    "question": "JRE consists of:",
+    "options": [
+      "JVM + Libraries",
+      "Compiler + JVM",
+      "JDK + JVM",
+      "Tools only"
+    ],
+    "answer": "JVM + Libraries"
+  },
+  {
+    "id": 37,
+    "topic": "General",
+    "question": "JVM is responsible for:",
+    "options": [
+      "Writing code",
+      "Compiling code",
+      "Executing bytecode",
+      "Packaging code"
+    ],
+    "answer": "Executing bytecode"
+  },
+  {
+    "id": 38,
+    "topic": "General",
+    "question": "PATH is used for:",
+    "options": [
+      "Loading classes",
+      "JVM execution",
+      "Java tools like javac",
+      "Packages"
+    ],
+    "answer": "Java tools like javac"
+  },
+  {
+    "id": 39,
+    "topic": "General",
+    "question": "CLASSPATH is used by:",
+    "options": [
+      "Compiler only",
+      "JVM only",
+      "ClassLoaders",
+      "OS"
+    ],
+    "answer": "ClassLoaders"
+  },
+  {
+    "id": 40,
+    "topic": "General",
+    "question": "Java is strongly typed because:",
+    "options": [
+      "No pointers",
+      "Strict type checking",
+      "JVM verification",
+      "Compilation"
+    ],
+    "answer": "Strict type checking"
+  },
+  {
+    "id": 41,
+    "topic": "General",
+    "question": "Which is NOT an identifier?",
+    "options": [
+      "total123",
+      "_value",
+      "$amount",
+      "123total"
+    ],
+    "answer": "123total"
+  },
+  {
+    "id": 42,
+    "topic": "General",
+    "question": "Java identifiers are:",
+    "options": [
+      "Case insensitive",
+      "Case sensitive",
+      "Numeric",
+      "Fixed"
+    ],
+    "answer": "Case sensitive"
+  },
+  {
+    "id": 43,
+    "topic": "General",
+    "question": "Which is a reserved but unused keyword?",
+    "options": [
+      "const",
+      "goto",
+      "Both A and B",
+      "enum"
+    ],
+    "answer": "Both A and B"
+  },
+  {
+    "id": 44,
+    "topic": "General",
+    "question": "true, false, null are:",
+    "options": [
+      "Keywords",
+      "Identifiers",
+      "Literals",
+      "Variables"
+    ],
+    "answer": "Literals"
+  },
+  {
+    "id": 45,
+    "topic": "General",
+    "question": "Default value of int variable is:",
+    "options": [
+      "null",
+      "1",
+      "0",
+      "Garbage"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 46,
+    "topic": "General",
+    "question": "Size of int is:",
+    "options": [
+      "2 bytes",
+      "4 bytes",
+      "8 bytes",
+      "1 byte"
+    ],
+    "answer": "4 bytes"
+  },
+  {
+    "id": 47,
+    "topic": "General",
+    "question": "Wrapper class for int is:",
+    "options": [
+      "Int",
+      "Integer",
+      "int",
+      "Long"
+    ],
+    "answer": "Integer"
+  },
+  {
+    "id": 48,
+    "topic": "General",
+    "question": "Which literal is invalid?",
+    "options": [
+      "10",
+      "010",
+      "0x10",
+      "0786"
+    ],
+    "answer": "0786"
+  },
+  {
+    "id": 49,
+    "topic": "General",
+    "question": "Default type of integer literal is:",
+    "options": [
+      "byte",
+      "short",
+      "int",
+      "long"
+    ],
+    "answer": "int"
+  },
+  {
+    "id": 50,
+    "topic": "General",
+    "question": "To specify long literal, suffix used is:",
+    "options": [
+      "f",
+      "d",
+      "l / L",
+      "s"
+    ],
+    "answer": "l / L"
+  },
+  {
+    "id": 51,
+    "topic": "General",
+    "question": "Which characters are allowed in Java identifiers?",
+    "options": [
+      "A–Z, a–z only",
+      "A–Z, a–z, 0–9",
+      "A–Z, a–z, 0–9, $, _",
+      "All special characters"
+    ],
+    "answer": "A–Z, a–z, 0–9, $, _"
+  },
+  {
+    "id": 52,
+    "topic": "General",
+    "question": "Which identifier is valid?",
+    "options": [
+      "total#",
+      "1value",
+      "_count",
+      "@sum"
+    ],
+    "answer": "_count"
+  },
+  {
+    "id": 53,
+    "topic": "General",
+    "question": "Java keywords are:",
+    "options": [
+      "Case-insensitive",
+      "Case-sensitive",
+      "Uppercase only",
+      "Lowercase only"
+    ],
+    "answer": "Lowercase only"
+  },
+  {
+    "id": 54,
+    "topic": "General",
+    "question": "Which is NOT a Java keyword?",
+    "options": [
+      "strictfp",
+      "synchronized",
+      "goto",
+      "unsigned"
+    ],
+    "answer": "unsigned"
+  },
+  {
+    "id": 55,
+    "topic": "General",
+    "question": "Which keyword is used to inherit a class?",
+    "options": [
+      "implements",
+      "extends",
+      "inherit",
+      "super"
+    ],
+    "answer": "extends"
+  },
+  {
+    "id": 56,
+    "topic": "General",
+    "question": "Multiple inheritance in Java is achieved using:",
+    "options": [
+      "Classes",
+      "Abstract classes",
+      "Interfaces",
+      "Constructors"
+    ],
+    "answer": "Interfaces"
+  },
+  {
+    "id": 57,
+    "topic": "General",
+    "question": "Which keyword is used to check runtime type?",
+    "options": [
+      "instanceof",
+      "typeOf",
+      "is",
+      "new"
+    ],
+    "answer": "instanceof"
+  },
+  {
+    "id": 58,
+    "topic": "General",
+    "question": "Which access modifier has the widest scope?",
+    "options": [
+      "private",
+      "protected",
+      "default",
+      "public"
+    ],
+    "answer": "public"
+  },
+  {
+    "id": 59,
+    "topic": "General",
+    "question": "private members are accessible:",
+    "options": [
+      "Anywhere",
+      "Within package",
+      "Within subclass",
+      "Within same class only"
+    ],
+    "answer": "Within same class only"
+  },
+  {
+    "id": 60,
+    "topic": "General",
+    "question": "protected members are accessible:",
+    "options": [
+      "Same class only",
+      "Same package only",
+      "Same package + subclasses",
+      "Anywhere"
+    ],
+    "answer": "Same package + subclasses"
+  },
+  {
+    "id": 61,
+    "topic": "General",
+    "question": "Default access modifier scope is:",
+    "options": [
+      "Class only",
+      "Package only",
+      "Subclass only",
+      "Project wide"
+    ],
+    "answer": "Package only"
+  },
+  {
+    "id": 62,
+    "topic": "General",
+    "question": "Which modifier is NOT allowed for local variables?",
+    "options": [
+      "final",
+      "static",
+      "default",
+      "private"
+    ],
+    "answer": "static"
+  },
+  {
+    "id": 63,
+    "topic": "General",
+    "question": "static variables are stored in:",
+    "options": [
+      "Heap",
+      "Stack",
+      "Method Area",
+      "PC Register"
+    ],
+    "answer": "Method Area"
+  },
+  {
+    "id": 64,
+    "topic": "General",
+    "question": "Instance variables are stored in:",
+    "options": [
+      "Stack",
+      "Heap",
+      "Method Area",
+      "Native stack"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 65,
+    "topic": "General",
+    "question": "Default value of instance int variable is:",
+    "options": [
+      "garbage",
+      "null",
+      "0",
+      "undefined"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 66,
+    "topic": "General",
+    "question": "Default value of boolean variable is:",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "0"
+    ],
+    "answer": "false"
+  },
+  {
+    "id": 67,
+    "topic": "General",
+    "question": "Size of byte data type is:",
+    "options": [
+      "1 bit",
+      "8 bits",
+      "16 bits",
+      "32 bits"
+    ],
+    "answer": "8 bits"
+  },
+  {
+    "id": 68,
+    "topic": "General",
+    "question": "Range of byte is:",
+    "options": [
+      "–127 to 128",
+      "–128 to 127",
+      "0 to 255",
+      "–256 to 255"
+    ],
+    "answer": "–128 to 127"
+  },
+  {
+    "id": 69,
+    "topic": "General",
+    "question": "Which is NOT a primitive data type?",
+    "options": [
+      "int",
+      "float",
+      "String",
+      "char"
+    ],
+    "answer": "String"
+  },
+  {
+    "id": 70,
+    "topic": "General",
+    "question": "Default type of floating-point literal is:",
+    "options": [
+      "float",
+      "double",
+      "long",
+      "int"
+    ],
+    "answer": "double"
+  },
+  {
+    "id": 71,
+    "topic": "General",
+    "question": "Which declaration is invalid?",
+    "options": [
+      "float f = 10.5f;",
+      "double d = 10;",
+      "float f = 10.5;",
+      "double d = 10.5;"
+    ],
+    "answer": "float f = 10.5;"
+  },
+  {
+    "id": 72,
+    "topic": "General",
+    "question": "Which suffix is used for float literal?",
+    "options": [
+      "d",
+      "D",
+      "f / F",
+      "l"
+    ],
+    "answer": "f / F"
+  },
+  {
+    "id": 73,
+    "topic": "General",
+    "question": "Which literal is hexadecimal?",
+    "options": [
+      "077",
+      "0x10",
+      "1010",
+      "10H"
+    ],
+    "answer": "0x10"
+  },
+  {
+    "id": 74,
+    "topic": "General",
+    "question": "Which octal literal is valid?",
+    "options": [
+      "089",
+      "078",
+      "077",
+      "098"
+    ],
+    "answer": "077"
+  },
+  {
+    "id": 75,
+    "topic": "General",
+    "question": "Which is invalid hexadecimal literal?",
+    "options": [
+      "0xFace",
+      "0XBeef",
+      "0xBeer",
+      "0x10"
+    ],
+    "answer": "0xBeer"
+  },
+  {
+    "id": 76,
+    "topic": "General",
+    "question": "char occupies:",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "4 bytes",
+      "Depends on OS"
+    ],
+    "answer": "2 bytes"
+  },
+  {
+    "id": 77,
+    "topic": "General",
+    "question": "Unicode representation starts with:",
+    "options": [
+      "\\x",
+      "\\n",
+      "\\u",
+      "\\d"
+    ],
+    "answer": "\\u"
+  },
+  {
+    "id": 78,
+    "topic": "General",
+    "question": "Which escape character represents new line?",
+    "options": [
+      "\\t",
+      "\\b",
+      "\\n",
+      "\\r"
+    ],
+    "answer": "\\n"
+  },
+  {
+    "id": 79,
+    "topic": "General",
+    "question": "Which literal represents absence of object?",
+    "options": [
+      "0",
+      "void",
+      "null",
+      "empty"
+    ],
+    "answer": "null"
+  },
+  {
+    "id": 80,
+    "topic": "General",
+    "question": "null can be assigned to:",
+    "options": [
+      "int",
+      "boolean",
+      "Object reference",
+      "char"
+    ],
+    "answer": "Object reference"
+  },
+  {
+    "id": 81,
+    "topic": "General",
+    "question": "boolean literal values are:",
+    "options": [
+      "0 and 1",
+      "yes and no",
+      "true and false",
+      "on and off"
+    ],
+    "answer": "true and false"
+  },
+  {
+    "id": 82,
+    "topic": "General",
+    "question": "Java allows implicit narrowing for:",
+    "options": [
+      "int to byte",
+      "float to int",
+      "int literal within range to byte",
+      "double to float"
+    ],
+    "answer": "int literal within range to byte"
+  },
+  {
+    "id": 83,
+    "topic": "General",
+    "question": "Which statement is true?",
+    "options": [
+      "Java supports unsigned int",
+      "Java supports pointers",
+      "Java is strongly typed",
+      "Java allows implicit casting always"
+    ],
+    "answer": "Java is strongly typed"
+  },
+  {
+    "id": 84,
+    "topic": "General",
+    "question": "Which wrapper class belongs to char?",
+    "options": [
+      "Char",
+      "CharWrapper",
+      "Character",
+      "String"
+    ],
+    "answer": "Character"
+  },
+  {
+    "id": 85,
+    "topic": "General",
+    "question": "Which keyword prevents overriding?",
+    "options": [
+      "static",
+      "abstract",
+      "final",
+      "private"
+    ],
+    "answer": "final"
+  },
+  {
+    "id": 86,
+    "topic": "General",
+    "question": "transient keyword is used with:",
+    "options": [
+      "Methods",
+      "Classes",
+      "Variables",
+      "Constructors"
+    ],
+    "answer": "Variables"
+  },
+  {
+    "id": 87,
+    "topic": "General",
+    "question": "volatile keyword ensures:",
+    "options": [
+      "Serialization",
+      "Thread safety",
+      "Visibility across threads",
+      "Atomicity"
+    ],
+    "answer": "Visibility across threads"
+  },
+  {
+    "id": 88,
+    "topic": "General",
+    "question": "strictfp ensures:",
+    "options": [
+      "Faster execution",
+      "Security",
+      "Floating-point consistency",
+      "Memory optimization"
+    ],
+    "answer": "Floating-point consistency"
+  },
+  {
+    "id": 89,
+    "topic": "General",
+    "question": "Which cannot be declared static?",
+    "options": [
+      "Variables",
+      "Methods",
+      "Blocks",
+      "Constructors"
+    ],
+    "answer": "Constructors"
+  },
+  {
+    "id": 90,
+    "topic": "General",
+    "question": "Which modifier is allowed for interfaces?",
+    "options": [
+      "private",
+      "protected",
+      "public",
+      "transient"
+    ],
+    "answer": "public"
+  },
+  {
+    "id": 91,
+    "topic": "General",
+    "question": "abstract class:",
+    "options": [
+      "Must have abstract method",
+      "Cannot have constructors",
+      "Cannot be instantiated",
+      "Cannot have variables"
+    ],
+    "answer": "Cannot be instantiated"
+  },
+  {
+    "id": 92,
+    "topic": "General",
+    "question": "final variable means:",
+    "options": [
+      "Value can change",
+      "Value fixed",
+      "Scope limited",
+      "Garbage collected"
+    ],
+    "answer": "Value fixed"
+  },
+  {
+    "id": 93,
+    "topic": "General",
+    "question": "Which keyword throws exception explicitly?",
+    "options": [
+      "throws",
+      "throw",
+      "catch",
+      "finally"
+    ],
+    "answer": "throw"
+  },
+  {
+    "id": 94,
+    "topic": "General",
+    "question": "throws keyword is used in:",
+    "options": [
+      "try block",
+      "catch block",
+      "method declaration",
+      "finally block"
+    ],
+    "answer": "method declaration"
+  },
+  {
+    "id": 95,
+    "topic": "General",
+    "question": "finally block executes:",
+    "options": [
+      "Only if exception occurs",
+      "Only if no exception",
+      "Always",
+      "Never"
+    ],
+    "answer": "Always"
+  },
+  {
+    "id": 96,
+    "topic": "General",
+    "question": "Which exception must be declared?",
+    "options": [
+      "RuntimeException",
+      "Error",
+      "Checked Exception",
+      "ArithmeticException"
+    ],
+    "answer": "Checked Exception"
+  },
+  {
+    "id": 97,
+    "topic": "General",
+    "question": "Which keyword stops loop execution?",
+    "options": [
+      "continue",
+      "break",
+      "return",
+      "stop"
+    ],
+    "answer": "break"
+  },
+  {
+    "id": 98,
+    "topic": "General",
+    "question": "Which loop executes at least once?",
+    "options": [
+      "for",
+      "while",
+      "do-while",
+      "enhanced for"
+    ],
+    "answer": "do-while"
+  },
+  {
+    "id": 99,
+    "topic": "General",
+    "question": "enhanced for loop works with:",
+    "options": [
+      "int only",
+      "Arrays & Iterable",
+      "Objects only",
+      "Maps only"
+    ],
+    "answer": "Arrays & Iterable"
+  },
+  {
+    "id": 100,
+    "topic": "General",
+    "question": "switch statement supports:",
+    "options": [
+      "String",
+      "int",
+      "enum",
+      "All above"
+    ],
+    "answer": "All above"
+  },
+  {
+    "id": 101,
+    "topic": "General",
+    "question": "Array index in Java starts from:",
+    "options": [
+      "1",
+      "0",
+      "–1",
+      "Depends on OS"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 102,
+    "topic": "General",
+    "question": "Default value of int array elements:",
+    "options": [
+      "null",
+      "1",
+      "0",
+      "Garbage"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 103,
+    "topic": "General",
+    "question": "Length of array is accessed using:",
+    "options": [
+      "size()",
+      "length()",
+      "length",
+      "getLength()"
+    ],
+    "answer": "length"
+  },
+  {
+    "id": 104,
+    "topic": "General",
+    "question": "Which is correct?",
+    "options": [
+      "int a[5];",
+      "int[] a = new int[5];",
+      "int a = new int[5];",
+      "array int a;"
+    ],
+    "answer": "int[] a = new int[5];"
+  },
+  {
+    "id": 105,
+    "topic": "General",
+    "question": "Multidimensional arrays in Java are:",
+    "options": [
+      "Continuous memory",
+      "Arrays of arrays",
+      "Pointers",
+      "Fixed size"
+    ],
+    "answer": "Arrays of arrays"
+  },
+  {
+    "id": 106,
+    "topic": "General",
+    "question": "Jagged arrays allow:",
+    "options": [
+      "Same row size",
+      "Different row sizes",
+      "Fixed columns",
+      "No rows"
+    ],
+    "answer": "Different row sizes"
+  },
+  {
+    "id": 107,
+    "topic": "General",
+    "question": "3D array is:",
+    "options": [
+      "Array of arrays",
+      "Array of 2D arrays",
+      "Array of objects",
+      "Invalid"
+    ],
+    "answer": "Array of 2D arrays"
+  },
+  {
+    "id": 108,
+    "topic": "General",
+    "question": "Which loop is best for arrays?",
+    "options": [
+      "while",
+      "do-while",
+      "for",
+      "for-each"
+    ],
+    "answer": "for-each"
+  },
+  {
+    "id": 109,
+    "topic": "General",
+    "question": "Instance variables are created:",
+    "options": [
+      "At class loading",
+      "At object creation",
+      "At method call",
+      "At JVM startup"
+    ],
+    "answer": "At object creation"
+  },
+  {
+    "id": 110,
+    "topic": "General",
+    "question": "Static variables are created:",
+    "options": [
+      "At object creation",
+      "At class loading",
+      "At method execution",
+      "At GC"
+    ],
+    "answer": "At class loading"
+  },
+  {
+    "id": 111,
+    "topic": "General",
+    "question": "Local variables scope is:",
+    "options": [
+      "Class",
+      "Object",
+      "Method/block",
+      "Package"
+    ],
+    "answer": "Method/block"
+  },
+  {
+    "id": 112,
+    "topic": "General",
+    "question": "JVM provides default values for:",
+    "options": [
+      "Local variables",
+      "Static variables",
+      "Method parameters",
+      "Block variables"
+    ],
+    "answer": "Static variables"
+  },
+  {
+    "id": 113,
+    "topic": "General",
+    "question": "Which variable must be initialized?",
+    "options": [
+      "Instance",
+      "Static",
+      "Local",
+      "Final"
+    ],
+    "answer": "Local"
+  },
+  {
+    "id": 114,
+    "topic": "General",
+    "question": "Var-args introduced in Java:",
+    "options": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6"
+    ],
+    "answer": "1.5"
+  },
+  {
+    "id": 115,
+    "topic": "General",
+    "question": "Var-args internally treated as:",
+    "options": [
+      "Object",
+      "List",
+      "Array",
+      "Collection"
+    ],
+    "answer": "Array"
+  },
+  {
+    "id": 116,
+    "topic": "General",
+    "question": "Which is valid var-arg declaration?",
+    "options": [
+      "m1(int x…)",
+      "m1(int… x)",
+      "m1(…int x)",
+      "m1(int x, …y)"
+    ],
+    "answer": "m1(int… x)"
+  },
+  {
+    "id": 117,
+    "topic": "General",
+    "question": "Var-arg parameter must be:",
+    "options": [
+      "First",
+      "Middle",
+      "Last",
+      "Anywhere"
+    ],
+    "answer": "Last"
+  },
+  {
+    "id": 118,
+    "topic": "General",
+    "question": "How many var-args allowed per method?",
+    "options": [
+      "Zero",
+      "One",
+      "Two",
+      "Any"
+    ],
+    "answer": "One"
+  },
+  {
+    "id": 119,
+    "topic": "General",
+    "question": "Which gets lowest priority?",
+    "options": [
+      "Overloaded",
+      "Overridden",
+      "Var-arg",
+      "Abstract"
+    ],
+    "answer": "Var-arg"
+  },
+  {
+    "id": 120,
+    "topic": "General",
+    "question": "main() method is checked by:",
+    "options": [
+      "Compiler",
+      "JVM",
+      "OS",
+      "JRE"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 121,
+    "topic": "General",
+    "question": "main() must be:",
+    "options": [
+      "public",
+      "static",
+      "void",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 122,
+    "topic": "General",
+    "question": "JVM searches main() with:",
+    "options": [
+      "int[]",
+      "Object[]",
+      "String[]",
+      "char[]"
+    ],
+    "answer": "String[]"
+  },
+  {
+    "id": 123,
+    "topic": "General",
+    "question": "main() return type must be:",
+    "options": [
+      "int",
+      "void",
+      "String",
+      "Object"
+    ],
+    "answer": "void"
+  },
+  {
+    "id": 124,
+    "topic": "General",
+    "question": "main() can be overloaded?",
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "JVM decides"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 125,
+    "topic": "General",
+    "question": "JVM calls which main?",
+    "options": [
+      "Any",
+      "Overloaded",
+      "String[] args",
+      "No-arg"
+    ],
+    "answer": "String[] args"
+  },
+  {
+    "id": 126,
+    "topic": "General",
+    "question": "If main() not found:",
+    "options": [
+      "Compile error",
+      "Runtime error",
+      "Logical error",
+      "Warning"
+    ],
+    "answer": "Runtime error"
+  },
+  {
+    "id": 127,
+    "topic": "General",
+    "question": "Command line arguments are:",
+    "options": [
+      "int",
+      "char",
+      "String",
+      "Object"
+    ],
+    "answer": "String"
+  },
+  {
+    "id": 128,
+    "topic": "General",
+    "question": "args.length gives:",
+    "options": [
+      "Number of classes",
+      "Number of arguments",
+      "Size of JVM",
+      "Memory size"
+    ],
+    "answer": "Number of arguments"
+  },
+  {
+    "id": 129,
+    "topic": "General",
+    "question": "main() can be final?",
+    "options": [
+      "No",
+      "Yes",
+      "Only static",
+      "Only public"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 130,
+    "topic": "General",
+    "question": "main() can be synchronized?",
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Only in Java 8"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 131,
+    "topic": "General",
+    "question": "main() is:",
+    "options": [
+      "Constructor",
+      "Special method",
+      "Normal static method",
+      "Abstract"
+    ],
+    "answer": "Normal static method"
+  },
+  {
+    "id": 132,
+    "topic": "General",
+    "question": "Inheritance applies to main():",
+    "options": [
+      "No",
+      "Yes",
+      "Sometimes",
+      "Only interfaces"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 133,
+    "topic": "General",
+    "question": "Overriding main() is:",
+    "options": [
+      "True overriding",
+      "Method hiding",
+      "Not allowed",
+      "Compile error"
+    ],
+    "answer": "Method hiding"
+  },
+  {
+    "id": 134,
+    "topic": "General",
+    "question": "Constructor name must be:",
+    "options": [
+      "Any",
+      "Same as class",
+      "main",
+      "Object"
+    ],
+    "answer": "Same as class"
+  },
+  {
+    "id": 135,
+    "topic": "General",
+    "question": "Constructor has return type?",
+    "options": [
+      "Yes",
+      "No",
+      "void",
+      "Object"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 136,
+    "topic": "General",
+    "question": "Default constructor is provided by:",
+    "options": [
+      "JVM",
+      "Compiler",
+      "JRE",
+      "Programmer"
+    ],
+    "answer": "Compiler"
+  },
+  {
+    "id": 137,
+    "topic": "General",
+    "question": "Constructor chaining uses:",
+    "options": [
+      "super",
+      "this",
+      "new",
+      "static"
+    ],
+    "answer": "this"
+  },
+  {
+    "id": 138,
+    "topic": "General",
+    "question": "Constructor call must be:",
+    "options": [
+      "Anywhere",
+      "Last statement",
+      "First statement",
+      "Optional"
+    ],
+    "answer": "First statement"
+  },
+  {
+    "id": 139,
+    "topic": "General",
+    "question": "Private constructor is used for:",
+    "options": [
+      "Inheritance",
+      "Abstraction",
+      "Singleton",
+      "Polymorphism"
+    ],
+    "answer": "Singleton"
+  },
+  {
+    "id": 140,
+    "topic": "General",
+    "question": "Constructor can be:",
+    "options": [
+      "static",
+      "final",
+      "private",
+      "abstract"
+    ],
+    "answer": "private"
+  },
+  {
+    "id": 141,
+    "topic": "General",
+    "question": "Instance block executes:",
+    "options": [
+      "Before constructor",
+      "After constructor",
+      "After main",
+      "Only once"
+    ],
+    "answer": "Before constructor"
+  },
+  {
+    "id": 142,
+    "topic": "General",
+    "question": "Static block executes:",
+    "options": [
+      "At object creation",
+      "At class loading",
+      "At method call",
+      "At GC"
+    ],
+    "answer": "At class loading"
+  },
+  {
+    "id": 143,
+    "topic": "General",
+    "question": "Multiple static blocks execute:",
+    "options": [
+      "Random",
+      "Reverse order",
+      "Top to bottom",
+      "Bottom to top"
+    ],
+    "answer": "Top to bottom"
+  },
+  {
+    "id": 144,
+    "topic": "General",
+    "question": "Coding standard for class name:",
+    "options": [
+      "lowercase",
+      "uppercase",
+      "CamelCase",
+      "snake_case"
+    ],
+    "answer": "CamelCase"
+  },
+  {
+    "id": 145,
+    "topic": "General",
+    "question": "Method names should be:",
+    "options": [
+      "Uppercase",
+      "lowercase camelCase",
+      "snake_case",
+      "Any"
+    ],
+    "answer": "lowercase camelCase"
+  },
+  {
+    "id": 146,
+    "topic": "General",
+    "question": "Package names should be:",
+    "options": [
+      "Uppercase",
+      "Lowercase",
+      "CamelCase",
+      "Mixed"
+    ],
+    "answer": "Lowercase"
+  },
+  {
+    "id": 147,
+    "topic": "General",
+    "question": "Multiple public classes in one file:",
+    "options": [
+      "Allowed",
+      "Not allowed",
+      "JVM decides",
+      "OS decides"
+    ],
+    "answer": "Not allowed"
+  },
+  {
+    "id": 148,
+    "topic": "General",
+    "question": "import java.util.* is:",
+    "options": [
+      "Explicit",
+      "Implicit",
+      "Static",
+      "Invalid"
+    ],
+    "answer": "Implicit"
+  },
+  {
+    "id": 149,
+    "topic": "General",
+    "question": "Explicit import improves:",
+    "options": [
+      "Performance",
+      "Readability",
+      "Compilation speed",
+      "Memory"
+    ],
+    "answer": "Readability"
+  },
+  {
+    "id": 150,
+    "topic": "General",
+    "question": "Running a class without main():",
+    "options": [
+      "Compiles",
+      "Runs",
+      "Runtime error",
+      "Silent exit"
+    ],
+    "answer": "Runtime error"
+  },
+  {
+    "id": 151,
+    "topic": "General",
+    "question": "JVM memory areas count is:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "5"
+  },
+  {
+    "id": 152,
+    "topic": "General",
+    "question": "Heap and Method area are:",
+    "options": [
+      "Thread safe",
+      "Shared",
+      "Local",
+      "Temporary"
+    ],
+    "answer": "Shared"
+  },
+  {
+    "id": 153,
+    "topic": "General",
+    "question": "Stack overflow occurs due to:",
+    "options": [
+      "Heap full",
+      "Too many method calls",
+      "GC failure",
+      "Class loading"
+    ],
+    "answer": "Too many method calls"
+  },
+  {
+    "id": 154,
+    "topic": "General",
+    "question": "OutOfMemoryError occurs in:",
+    "options": [
+      "Stack",
+      "Heap",
+      "PC Register",
+      "Native Stack"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 155,
+    "topic": "General",
+    "question": "Bytecode verifier runs during:",
+    "options": [
+      "Loading",
+      "Linking",
+      "Execution",
+      "GC"
+    ],
+    "answer": "Linking"
+  },
+  {
+    "id": 156,
+    "topic": "General",
+    "question": "Symbolic references resolved during:",
+    "options": [
+      "Verify",
+      "Prepare",
+      "Resolve",
+      "Initialize"
+    ],
+    "answer": "Resolve"
+  },
+  {
+    "id": 157,
+    "topic": "General",
+    "question": "JVM instruction pointer stored in:",
+    "options": [
+      "Heap",
+      "Stack",
+      "PC Register",
+      "Method Area"
+    ],
+    "answer": "PC Register"
+  },
+  {
+    "id": 158,
+    "topic": "General",
+    "question": "Which is NOT JVM component?",
+    "options": [
+      "ClassLoader",
+      "Execution Engine",
+      "JIT",
+      "Compiler"
+    ],
+    "answer": "Compiler"
+  },
+  {
+    "id": 159,
+    "topic": "General",
+    "question": "JIT compiles:",
+    "options": [
+      "Source code",
+      "Bytecode",
+      "Native code",
+      "JVM code"
+    ],
+    "answer": "Bytecode"
+  },
+  {
+    "id": 160,
+    "topic": "General",
+    "question": "Profiler identifies:",
+    "options": [
+      "Dead code",
+      "Hotspots",
+      "Threads",
+      "Memory leaks"
+    ],
+    "answer": "Hotspots"
+  },
+  {
+    "id": 161,
+    "topic": "General",
+    "question": "GC works on:",
+    "options": [
+      "Classes",
+      "Methods",
+      "Objects",
+      "Threads"
+    ],
+    "answer": "Objects"
+  },
+  {
+    "id": 162,
+    "topic": "General",
+    "question": "finalize() is called by:",
+    "options": [
+      "Programmer",
+      "JVM",
+      "Compiler",
+      "OS"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 163,
+    "topic": "General",
+    "question": "finalize() is guaranteed?",
+    "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Always"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 164,
+    "topic": "General",
+    "question": "ClassLoader follows:",
+    "options": [
+      "FIFO",
+      "LIFO",
+      "Delegation model",
+      "Random"
+    ],
+    "answer": "Delegation model"
+  },
+  {
+    "id": 165,
+    "topic": "General",
+    "question": "Application ClassLoader loads:",
+    "options": [
+      "rt.jar",
+      "ext classes",
+      "User classes",
+      "JVM classes"
+    ],
+    "answer": "User classes"
+  },
+  {
+    "id": 166,
+    "topic": "General",
+    "question": "Which cannot be synchronized?",
+    "options": [
+      "Method",
+      "Block",
+      "Variable",
+      "Static method"
+    ],
+    "answer": "Variable"
+  },
+  {
+    "id": 167,
+    "topic": "General",
+    "question": "synchronized static method locks:",
+    "options": [
+      "Object",
+      "Class",
+      "Thread",
+      "JVM"
+    ],
+    "answer": "Class"
+  },
+  {
+    "id": 168,
+    "topic": "General",
+    "question": "Volatile does NOT guarantee:",
+    "options": [
+      "Visibility",
+      "Atomicity",
+      "Ordering",
+      "Consistency"
+    ],
+    "answer": "Atomicity"
+  },
+  {
+    "id": 169,
+    "topic": "General",
+    "question": "transient fields are:",
+    "options": [
+      "Serialized",
+      "Ignored in serialization",
+      "Static",
+      "Final"
+    ],
+    "answer": "Ignored in serialization"
+  },
+  {
+    "id": 170,
+    "topic": "General",
+    "question": "Serializable interface is:",
+    "options": [
+      "Abstract",
+      "Marker",
+      "Functional",
+      "Cloneable"
+    ],
+    "answer": "Marker"
+  },
+  {
+    "id": 171,
+    "topic": "General",
+    "question": "Which exception is unchecked?",
+    "options": [
+      "IOException",
+      "SQLException",
+      "NullPointerException",
+      "ClassNotFoundException"
+    ],
+    "answer": "NullPointerException"
+  },
+  {
+    "id": 172,
+    "topic": "General",
+    "question": "try block must be followed by:",
+    "options": [
+      "catch only",
+      "finally only",
+      "catch or finally",
+      "nothing"
+    ],
+    "answer": "catch or finally"
+  },
+  {
+    "id": 173,
+    "topic": "General",
+    "question": "One try block can have:",
+    "options": [
+      "One catch",
+      "Two catch",
+      "Multiple catch",
+      "None"
+    ],
+    "answer": "Multiple catch"
+  },
+  {
+    "id": 174,
+    "topic": "General",
+    "question": "catch blocks execute:",
+    "options": [
+      "Sequentially",
+      "Random",
+      "First matching",
+      "All"
+    ],
+    "answer": "First matching"
+  },
+  {
+    "id": 175,
+    "topic": "General",
+    "question": "Order of catch blocks should be:",
+    "options": [
+      "Child to parent",
+      "Parent to child",
+      "Any",
+      "JVM decides"
+    ],
+    "answer": "Child to parent"
+  },
+  {
+    "id": 176,
+    "topic": "General",
+    "question": "Which statement is true?",
+    "options": [
+      "finally may not execute",
+      "finally always executes",
+      "finally executes only if exception",
+      "finally executes only without exception"
+    ],
+    "answer": "finally always executes"
+  },
+  {
+    "id": 177,
+    "topic": "General",
+    "question": "return inside try:",
+    "options": [
+      "Skips finally",
+      "Executes finally",
+      "Causes error",
+      "JVM stops"
+    ],
+    "answer": "Executes finally"
+  },
+  {
+    "id": 178,
+    "topic": "General",
+    "question": "break in switch exits:",
+    "options": [
+      "if",
+      "loop only",
+      "switch",
+      "method"
+    ],
+    "answer": "switch"
+  },
+  {
+    "id": 179,
+    "topic": "General",
+    "question": "continue skips:",
+    "options": [
+      "Loop",
+      "Current iteration",
+      "Method",
+      "Class"
+    ],
+    "answer": "Current iteration"
+  },
+  {
+    "id": 180,
+    "topic": "General",
+    "question": "enum extends:",
+    "options": [
+      "Object",
+      "Enum",
+      "Class",
+      "Interface"
+    ],
+    "answer": "Enum"
+  },
+  {
+    "id": 181,
+    "topic": "General",
+    "question": "Assertions enabled using:",
+    "options": [
+      "javac",
+      "java",
+      "-ea",
+      "-cp"
+    ],
+    "answer": "-ea"
+  },
+  {
+    "id": 182,
+    "topic": "General",
+    "question": "assert keyword used for:",
+    "options": [
+      "Error handling",
+      "Debugging",
+      "Looping",
+      "Exception"
+    ],
+    "answer": "Debugging"
+  },
+  {
+    "id": 183,
+    "topic": "General",
+    "question": "Which collection allows duplicates?",
+    "options": [
+      "Set",
+      "Map",
+      "List",
+      "Queue"
+    ],
+    "answer": "List"
+  },
+  {
+    "id": 184,
+    "topic": "General",
+    "question": "Which is NOT true?",
+    "options": [
+      "Java is portable",
+      "Java is secure",
+      "Java uses pointers",
+      "Java is multithreaded"
+    ],
+    "answer": "Java uses pointers"
+  },
+  {
+    "id": 185,
+    "topic": "General",
+    "question": "Thread creation methods:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "2"
+  },
+  {
+    "id": 186,
+    "topic": "General",
+    "question": "Thread memory is shared except:",
+    "options": [
+      "Heap",
+      "Method Area",
+      "Stack",
+      "Static"
+    ],
+    "answer": "Stack"
+  },
+  {
+    "id": 187,
+    "topic": "General",
+    "question": "Deadlock occurs due to:",
+    "options": [
+      "GC",
+      "Circular waiting",
+      "JIT",
+      "Exception"
+    ],
+    "answer": "Circular waiting"
+  },
+  {
+    "id": 188,
+    "topic": "General",
+    "question": "JVM exits when:",
+    "options": [
+      "main ends",
+      "Non-daemon threads end",
+      "GC runs",
+      "Exception occurs"
+    ],
+    "answer": "Non-daemon threads end"
+  },
+  {
+    "id": 189,
+    "topic": "General",
+    "question": "Daemon thread example:",
+    "options": [
+      "main",
+      "GC",
+      "user thread",
+      "worker"
+    ],
+    "answer": "GC"
+  },
+  {
+    "id": 190,
+    "topic": "General",
+    "question": "finalize() belongs to:",
+    "options": [
+      "Thread",
+      "Object",
+      "JVM",
+      "ClassLoader"
+    ],
+    "answer": "Object"
+  },
+  {
+    "id": 191,
+    "topic": "General",
+    "question": "String objects are:",
+    "options": [
+      "Mutable",
+      "Immutable",
+      "Dynamic",
+      "Volatile"
+    ],
+    "answer": "Immutable"
+  },
+  {
+    "id": 192,
+    "topic": "General",
+    "question": "String literals stored in:",
+    "options": [
+      "Heap",
+      "Stack",
+      "SCP",
+      "Method Area"
+    ],
+    "answer": "SCP"
+  },
+  {
+    "id": 193,
+    "topic": "General",
+    "question": "new String(\"abc\") creates:",
+    "options": [
+      "0 objects",
+      "1 object",
+      "2 objects",
+      "3 objects"
+    ],
+    "answer": "2 objects"
+  },
+  {
+    "id": 194,
+    "topic": "General",
+    "question": "== compares:",
+    "options": [
+      "Values",
+      "References",
+      "Content",
+      "Length"
+    ],
+    "answer": "References"
+  },
+  {
+    "id": 195,
+    "topic": "General",
+    "question": "equals() compares:",
+    "options": [
+      "Reference",
+      "Hashcode",
+      "Content",
+      "Address"
+    ],
+    "answer": "Content"
+  },
+  {
+    "id": 196,
+    "topic": "General",
+    "question": "StringBuilder is:",
+    "options": [
+      "Immutable",
+      "Thread-safe",
+      "Mutable",
+      "Final"
+    ],
+    "answer": "Mutable"
+  },
+  {
+    "id": 197,
+    "topic": "General",
+    "question": "StringBuffer is:",
+    "options": [
+      "Non-synchronized",
+      "Synchronized",
+      "Immutable",
+      "Final"
+    ],
+    "answer": "Synchronized"
+  },
+  {
+    "id": 198,
+    "topic": "General",
+    "question": "HashMap allows:",
+    "options": [
+      "Duplicate keys",
+      "One null key",
+      "Multiple null keys",
+      "No null"
+    ],
+    "answer": "One null key"
+  },
+  {
+    "id": 199,
+    "topic": "General",
+    "question": "TreeSet stores:",
+    "options": [
+      "Insertion order",
+      "Sorted order",
+      "Random order",
+      "Reverse order"
+    ],
+    "answer": "Sorted order"
+  },
+  {
+    "id": 200,
+    "topic": "General",
+    "question": "Comparable used for:",
+    "options": [
+      "Sorting objects",
+      "Searching",
+      "Hashing",
+      "Iteration"
+    ],
+    "answer": "Sorting objects"
+  },
+  {
+    "id": 201,
+    "topic": "Java Basics & History",
+    "question": "Java was developed by",
+    "options": [
+      "Oracle",
+      "Microsoft",
+      "James Gosling",
+      "IBM"
+    ],
+    "answer": "James Gosling"
+  },
+  {
+    "id": 202,
+    "topic": "Java Basics & History",
+    "question": "First public Java version released in",
+    "options": [
+      "1991",
+      "1993",
+      "1995",
+      "1997"
+    ],
+    "answer": "1995"
+  },
+  {
+    "id": 203,
+    "topic": "Java Basics & History",
+    "question": "WORA means",
+    "options": [
+      "Write Once Read Anywhere",
+      "Write Once Run Anywhere",
+      "Work Once Run Anywhere",
+      "Write Once Run Always"
+    ],
+    "answer": "Write Once Run Anywhere"
+  },
+  {
+    "id": 204,
+    "topic": "Java Basics & History",
+    "question": "Java is platform independent because of",
+    "options": [
+      "JDK",
+      "JRE",
+      "Bytecode",
+      "OS"
+    ],
+    "answer": "Bytecode"
+  },
+  {
+    "id": 205,
+    "topic": "Java Basics & History",
+    "question": "Java bytecode runs on",
+    "options": [
+      "OS",
+      "CPU",
+      "JVM",
+      "JRE"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 206,
+    "topic": "Java Basics & History",
+    "question": "Java is robust mainly due to",
+    "options": [
+      "Macros",
+      "Pointers",
+      "Garbage Collection",
+      "Templates"
+    ],
+    "answer": "Garbage Collection"
+  },
+  {
+    "id": 207,
+    "topic": "Java Basics & History",
+    "question": "Which feature Java does NOT support?",
+    "options": [
+      "OOP",
+      "Multiple inheritance with classes",
+      "Multithreading",
+      "Dynamic loading"
+    ],
+    "answer": "Multiple inheritance with classes"
+  },
+  {
+    "id": 208,
+    "topic": "Java Basics & History",
+    "question": "Automatic memory management is done by",
+    "options": [
+      "Compiler",
+      "OS",
+      "JVM",
+      "JDK"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 209,
+    "topic": "Java Basics & History",
+    "question": "Java supports multithreading because",
+    "options": [
+      "Threads share memory",
+      "Threads are heavy",
+      "Each thread has separate heap",
+      "Threads are OS-level"
+    ],
+    "answer": "Threads share memory"
+  },
+  {
+    "id": 210,
+    "topic": "Java Basics & History",
+    "question": "Java programs are secure because",
+    "options": [
+      "No pointers",
+      "Bytecode verification",
+      "Sandbox execution",
+      "All of the above"
+    ],
+    "answer": "All of the above"
+  },
+  {
+    "id": 211,
+    "topic": "Java Basics & History",
+    "question": "Java is called dynamic because",
+    "options": [
+      "Uses JIT",
+      "Supports dynamic loading",
+      "Uses bytecode",
+      "Uses interpreter"
+    ],
+    "answer": "Supports dynamic loading"
+  },
+  {
+    "id": 212,
+    "topic": "Java Basics & History",
+    "question": "ClassLoader is part of",
+    "options": [
+      "JVM",
+      "JDK",
+      "Compiler",
+      "OS"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 213,
+    "topic": "Java Basics & History",
+    "question": "Security Manager controls",
+    "options": [
+      "Threads",
+      "Memory",
+      "Resource access",
+      "Compilation"
+    ],
+    "answer": "Resource access"
+  },
+  {
+    "id": 214,
+    "topic": "Java Basics & History",
+    "question": "Bytecode is",
+    "options": [
+      "OS dependent",
+      "CPU dependent",
+      "Platform independent",
+      "Executable code"
+    ],
+    "answer": "Platform independent"
+  },
+  {
+    "id": 215,
+    "topic": "Java Basics & History",
+    "question": "Executable code is",
+    "options": [
+      "Platform independent",
+      "JVM dependent",
+      "OS dependent",
+      "Bytecode"
+    ],
+    "answer": "OS dependent"
+  },
+  {
+    "id": 216,
+    "topic": "Java Basics & History",
+    "question": "Java interpreter executes",
+    "options": [
+      "Source code",
+      "Bytecode",
+      "Machine code",
+      "Assembly"
+    ],
+    "answer": "Bytecode"
+  },
+  {
+    "id": 217,
+    "topic": "Java Basics & History",
+    "question": "Compilation produces",
+    "options": [
+      ".exe",
+      ".obj",
+      ".class",
+      ".jar"
+    ],
+    "answer": ".class"
+  },
+  {
+    "id": 218,
+    "topic": "Java Basics & History",
+    "question": "Interpretation happens at",
+    "options": [
+      "Compile time",
+      "Runtime",
+      "Load time",
+      "Link time"
+    ],
+    "answer": "Runtime"
+  },
+  {
+    "id": 219,
+    "topic": "Java Basics & History",
+    "question": "Java compiler command is",
+    "options": [
+      "java",
+      "javap",
+      "javac",
+      "javadoc"
+    ],
+    "answer": "javac"
+  },
+  {
+    "id": 220,
+    "topic": "Java Basics & History",
+    "question": "Java runtime command is",
+    "options": [
+      "javac",
+      "java",
+      "jvm",
+      "jar"
+    ],
+    "answer": "java"
+  },
+  {
+    "id": 221,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Static loading happens",
+    "options": [
+      "At runtime",
+      "Before execution",
+      "On demand",
+      "During GC"
+    ],
+    "answer": "Before execution"
+  },
+  {
+    "id": 222,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Dynamic loading happens",
+    "options": [
+      "Before execution",
+      "At compile time",
+      "At runtime",
+      "At link time"
+    ],
+    "answer": "At runtime"
+  },
+  {
+    "id": 223,
+    "topic": "Static vs Dynamic Loading",
+    "question": "C language follows",
+    "options": [
+      "Dynamic loading",
+      "Static loading",
+      "Hybrid loading",
+      "Lazy loading"
+    ],
+    "answer": "Static loading"
+  },
+  {
+    "id": 224,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Java follows",
+    "options": [
+      "Static loading",
+      "Dynamic loading",
+      "Manual loading",
+      "No loading"
+    ],
+    "answer": "Dynamic loading"
+  },
+  {
+    "id": 225,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Dynamic loading reduces",
+    "options": [
+      "Performance",
+      "Flexibility",
+      "Memory usage",
+      "Overhead"
+    ],
+    "answer": "Overhead"
+  },
+  {
+    "id": 226,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Static loading increases",
+    "options": [
+      "Speed",
+      "Complexity",
+      "Flexibility",
+      "Security"
+    ],
+    "answer": "Complexity"
+  },
+  {
+    "id": 227,
+    "topic": "Static vs Dynamic Loading",
+    "question": "JVM loads classes",
+    "options": [
+      "At compile time",
+      "At runtime",
+      "At installation",
+      "At shutdown"
+    ],
+    "answer": "At runtime"
+  },
+  {
+    "id": 228,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Object creation triggers",
+    "options": [
+      "GC",
+      "Dynamic loading",
+      "Static loading",
+      "Linking"
+    ],
+    "answer": "Dynamic loading"
+  },
+  {
+    "id": 229,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Dynamic loading supports",
+    "options": [
+      "Modularity",
+      "Polymorphism",
+      "Abstraction",
+      "Encapsulation"
+    ],
+    "answer": "Modularity"
+  },
+  {
+    "id": 230,
+    "topic": "Static vs Dynamic Loading",
+    "question": "Static loading example language",
+    "options": [
+      "Java",
+      "Python",
+      "C",
+      "JavaScript"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 231,
+    "topic": "JVM Architecture",
+    "question": "JVM consists of",
+    "options": [
+      "Compiler only",
+      "Runtime environment",
+      "Collection of programs",
+      "OS"
+    ],
+    "answer": "Collection of programs"
+  },
+  {
+    "id": 232,
+    "topic": "JVM Architecture",
+    "question": "JVM is called virtual because",
+    "options": [
+      "It uses VM",
+      "It is imaginary",
+      "It is a running program",
+      "It uses virtualization"
+    ],
+    "answer": "It is a running program"
+  },
+  {
+    "id": 233,
+    "topic": "JVM Architecture",
+    "question": "JVM main responsibility",
+    "options": [
+      "Write code",
+      "Compile code",
+      "Execute bytecode",
+      "Debug code"
+    ],
+    "answer": "Execute bytecode"
+  },
+  {
+    "id": 234,
+    "topic": "JVM Architecture",
+    "question": "ClassLoader loads classes",
+    "options": [
+      "At compile time",
+      "At runtime",
+      "At install time",
+      "At shutdown"
+    ],
+    "answer": "At runtime"
+  },
+  {
+    "id": 235,
+    "topic": "JVM Architecture",
+    "question": "Bootstrap ClassLoader loads",
+    "options": [
+      "Application classes",
+      "ext classes",
+      "rt.jar",
+      "User classes"
+    ],
+    "answer": "rt.jar"
+  },
+  {
+    "id": 236,
+    "topic": "JVM Architecture",
+    "question": "Highest priority ClassLoader",
+    "options": [
+      "Application",
+      "Extension",
+      "Bootstrap",
+      "Custom"
+    ],
+    "answer": "Bootstrap"
+  },
+  {
+    "id": 237,
+    "topic": "JVM Architecture",
+    "question": "Extension ClassLoader loads from",
+    "options": [
+      "bin",
+      "ext folder",
+      "classpath",
+      "lib/src"
+    ],
+    "answer": "ext folder"
+  },
+  {
+    "id": 238,
+    "topic": "JVM Architecture",
+    "question": "Application ClassLoader loads",
+    "options": [
+      "rt.jar",
+      "ext",
+      "User classes",
+      "JVM classes"
+    ],
+    "answer": "User classes"
+  },
+  {
+    "id": 239,
+    "topic": "JVM Architecture",
+    "question": "Delegation Hierarchy means",
+    "options": [
+      "Parent first",
+      "Child first",
+      "Random",
+      "Parallel"
+    ],
+    "answer": "Parent first"
+  },
+  {
+    "id": 240,
+    "topic": "JVM Architecture",
+    "question": "Linking phase includes",
+    "options": [
+      "Loading",
+      "Verify",
+      "Resolve",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 241,
+    "topic": "JVM Architecture",
+    "question": "Bytecode verification happens in",
+    "options": [
+      "Loading",
+      "Linking",
+      "Initialization",
+      "Execution"
+    ],
+    "answer": "Linking"
+  },
+  {
+    "id": 242,
+    "topic": "JVM Architecture",
+    "question": "Static variables get memory in",
+    "options": [
+      "Loading",
+      "Verify",
+      "Prepare",
+      "Resolve"
+    ],
+    "answer": "Prepare"
+  },
+  {
+    "id": 243,
+    "topic": "JVM Architecture",
+    "question": "Static blocks execute in",
+    "options": [
+      "Prepare",
+      "Resolve",
+      "Initialization",
+      "Execution"
+    ],
+    "answer": "Initialization"
+  },
+  {
+    "id": 244,
+    "topic": "JVM Architecture",
+    "question": "Method Area stores",
+    "options": [
+      "Objects",
+      "Instance variables",
+      "Class data",
+      "Local variables"
+    ],
+    "answer": "Class data"
+  },
+  {
+    "id": 245,
+    "topic": "JVM Architecture",
+    "question": "Heap stores",
+    "options": [
+      "Class info",
+      "Static variables",
+      "Objects",
+      "Methods"
+    ],
+    "answer": "Objects"
+  },
+  {
+    "id": 246,
+    "topic": "JVM Architecture",
+    "question": "Heap is",
+    "options": [
+      "Thread safe",
+      "Shared",
+      "Local",
+      "Private"
+    ],
+    "answer": "Shared"
+  },
+  {
+    "id": 247,
+    "topic": "JVM Architecture",
+    "question": "Stack memory is",
+    "options": [
+      "Shared",
+      "Thread safe",
+      "Common",
+      "Global"
+    ],
+    "answer": "Thread safe"
+  },
+  {
+    "id": 248,
+    "topic": "JVM Architecture",
+    "question": "Stack frame created for",
+    "options": [
+      "Object",
+      "Thread",
+      "Method call",
+      "Class"
+    ],
+    "answer": "Method call"
+  },
+  {
+    "id": 249,
+    "topic": "JVM Architecture",
+    "question": "Local variables stored in",
+    "options": [
+      "Heap",
+      "Method area",
+      "Stack",
+      "PC register"
+    ],
+    "answer": "Stack"
+  },
+  {
+    "id": 250,
+    "topic": "JVM Architecture",
+    "question": "Operand stack used for",
+    "options": [
+      "Variables",
+      "Instructions",
+      "Intermediate results",
+      "Objects"
+    ],
+    "answer": "Intermediate results"
+  },
+  {
+    "id": 251,
+    "topic": "JVM Architecture",
+    "question": "Frame data stores",
+    "options": [
+      "Bytecode",
+      "Catch info",
+      "Objects",
+      "Variables"
+    ],
+    "answer": "Catch info"
+  },
+  {
+    "id": 252,
+    "topic": "JVM Architecture",
+    "question": "PC Register stores",
+    "options": [
+      "Object address",
+      "Current instruction",
+      "Next instruction",
+      "Method name"
+    ],
+    "answer": "Next instruction"
+  },
+  {
+    "id": 253,
+    "topic": "JVM Architecture",
+    "question": "Native methods stored in",
+    "options": [
+      "Heap",
+      "Stack",
+      "Native stack",
+      "Method area"
+    ],
+    "answer": "Native stack"
+  },
+  {
+    "id": 254,
+    "topic": "JVM Architecture",
+    "question": "Interpreter executes",
+    "options": [
+      "Faster",
+      "Slower",
+      "Native code",
+      "Source code"
+    ],
+    "answer": "Slower"
+  },
+  {
+    "id": 255,
+    "topic": "JVM Architecture",
+    "question": "JIT improves performance by",
+    "options": [
+      "Interpretation",
+      "Native compilation",
+      "Caching",
+      "Threading"
+    ],
+    "answer": "Native compilation"
+  },
+  {
+    "id": 256,
+    "topic": "JVM Architecture",
+    "question": "Profiler identifies",
+    "options": [
+      "Bugs",
+      "Memory leaks",
+      "Hotspots",
+      "Threads"
+    ],
+    "answer": "Hotspots"
+  },
+  {
+    "id": 257,
+    "topic": "JVM Architecture",
+    "question": "GC removes",
+    "options": [
+      "Classes",
+      "Methods",
+      "Unused objects",
+      "Variables"
+    ],
+    "answer": "Unused objects"
+  },
+  {
+    "id": 258,
+    "topic": "JVM Architecture",
+    "question": "System.gc()",
+    "options": [
+      "Forces GC",
+      "Guarantees GC",
+      "Requests GC",
+      "Disables GC"
+    ],
+    "answer": "Requests GC"
+  },
+  {
+    "id": 259,
+    "topic": "JVM Architecture",
+    "question": "JNI allows",
+    "options": [
+      "Java to Java calls",
+      "Java to native calls",
+      "Native to JVM",
+      "JVM to OS"
+    ],
+    "answer": "Java to native calls"
+  },
+  {
+    "id": 260,
+    "topic": "JVM Architecture",
+    "question": "Native libraries written in",
+    "options": [
+      "Java",
+      "Bytecode",
+      "C/C++",
+      "Python"
+    ],
+    "answer": "C/C++"
+  },
+  {
+    "id": 261,
+    "topic": "JVM Architecture",
+    "question": "JVM is part of",
+    "options": [
+      "JDK only",
+      "JRE only",
+      "Both",
+      "None"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 262,
+    "topic": "JVM Architecture",
+    "question": "JVM is OS dependent",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "id": 263,
+    "topic": "JVM Architecture",
+    "question": "Bytecode is OS dependent",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "id": 264,
+    "topic": "JVM Architecture",
+    "question": "Each JVM has",
+    "options": [
+      "Multiple heaps",
+      "One heap",
+      "Multiple stacks",
+      "Both B and C"
+    ],
+    "answer": "Both B and C"
+  },
+  {
+    "id": 265,
+    "topic": "JVM Architecture",
+    "question": "Method area is",
+    "options": [
+      "Thread safe",
+      "Shared",
+      "Local",
+      "Private"
+    ],
+    "answer": "Shared"
+  },
+  {
+    "id": 266,
+    "topic": "JVM Architecture",
+    "question": "Stack overflow occurs due to",
+    "options": [
+      "Heap full",
+      "Infinite recursion",
+      "GC failure",
+      "Thread deadlock"
+    ],
+    "answer": "Infinite recursion"
+  },
+  {
+    "id": 267,
+    "topic": "JVM Architecture",
+    "question": "OutOfMemoryError relates to",
+    "options": [
+      "Stack",
+      "Heap",
+      "PC",
+      "Method area"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 268,
+    "topic": "JVM Architecture",
+    "question": "JVM loads classes",
+    "options": [
+      "Once",
+      "Every time",
+      "On demand",
+      "At startup"
+    ],
+    "answer": "On demand"
+  },
+  {
+    "id": 269,
+    "topic": "JVM Architecture",
+    "question": "Execution Engine includes",
+    "options": [
+      "Interpreter",
+      "JIT",
+      "GC",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 270,
+    "topic": "JVM Architecture",
+    "question": "JVM architecture is",
+    "options": [
+      "Fixed",
+      "Flexible",
+      "Same across OS",
+      "Platform independent"
+    ],
+    "answer": "Flexible"
+  },
+  {
+    "id": 271,
+    "topic": "Identifiers & Keywords",
+    "question": "Valid identifier",
+    "options": [
+      "123abc",
+      "_abc",
+      "abc#",
+      "abc@"
+    ],
+    "answer": "_abc"
+  },
+  {
+    "id": 272,
+    "topic": "Identifiers & Keywords",
+    "question": "Identifiers can contain",
+    "options": [
+      "$",
+      "_",
+      "Digits",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 273,
+    "topic": "Identifiers & Keywords",
+    "question": "Identifiers cannot start with",
+    "options": [
+      "Letter",
+      "_",
+      "$",
+      "Digit"
+    ],
+    "answer": "Digit"
+  },
+  {
+    "id": 274,
+    "topic": "Identifiers & Keywords",
+    "question": "Java is case sensitive",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 275,
+    "topic": "Identifiers & Keywords",
+    "question": "Keywords can be identifiers",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 276,
+    "topic": "Identifiers & Keywords",
+    "question": "const and goto are",
+    "options": [
+      "Used keywords",
+      "Reserved keywords",
+      "Identifiers",
+      "Literals"
+    ],
+    "answer": "Reserved keywords"
+  },
+  {
+    "id": 277,
+    "topic": "Identifiers & Keywords",
+    "question": "true is",
+    "options": [
+      "Keyword",
+      "Identifier",
+      "Literal",
+      "Variable"
+    ],
+    "answer": "Literal"
+  },
+  {
+    "id": 278,
+    "topic": "Identifiers & Keywords",
+    "question": "null is",
+    "options": [
+      "Object",
+      "Keyword",
+      "Literal",
+      "Variable"
+    ],
+    "answer": "Literal"
+  },
+  {
+    "id": 279,
+    "topic": "Identifiers & Keywords",
+    "question": "Total keywords in Java",
+    "options": [
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "answer": "52"
+  },
+  {
+    "id": 280,
+    "topic": "Identifiers & Keywords",
+    "question": "static is",
+    "options": [
+      "Access modifier",
+      "Non-access modifier",
+      "Keyword",
+      "Both B and C"
+    ],
+    "answer": "Both B and C"
+  },
+  {
+    "id": 281,
+    "topic": "Identifiers & Keywords",
+    "question": "volatile used with",
+    "options": [
+      "Methods",
+      "Classes",
+      "Variables",
+      "Constructors"
+    ],
+    "answer": "Variables"
+  },
+  {
+    "id": 282,
+    "topic": "Identifiers & Keywords",
+    "question": "transient used in",
+    "options": [
+      "Serialization",
+      "Threading",
+      "GC",
+      "Compilation"
+    ],
+    "answer": "Serialization"
+  },
+  {
+    "id": 283,
+    "topic": "Identifiers & Keywords",
+    "question": "strictfp controls",
+    "options": [
+      "Memory",
+      "Threading",
+      "Floating precision",
+      "GC"
+    ],
+    "answer": "Floating precision"
+  },
+  {
+    "id": 284,
+    "topic": "Identifiers & Keywords",
+    "question": "synchronized used for",
+    "options": [
+      "Security",
+      "Performance",
+      "Thread safety",
+      "Compilation"
+    ],
+    "answer": "Thread safety"
+  },
+  {
+    "id": 285,
+    "topic": "Identifiers & Keywords",
+    "question": "abstract class can be instantiated",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 286,
+    "topic": "Identifiers & Keywords",
+    "question": "final method can be",
+    "options": [
+      "Overridden",
+      "Inherited",
+      "Hidden",
+      "Overloaded"
+    ],
+    "answer": "Overloaded"
+  },
+  {
+    "id": 287,
+    "topic": "Identifiers & Keywords",
+    "question": "final variable",
+    "options": [
+      "Can change",
+      "Cannot change",
+      "Optional",
+      "Static only"
+    ],
+    "answer": "Cannot change"
+  },
+  {
+    "id": 288,
+    "topic": "Identifiers & Keywords",
+    "question": "public scope is",
+    "options": [
+      "Package",
+      "Class",
+      "Anywhere",
+      "Subclass"
+    ],
+    "answer": "Anywhere"
+  },
+  {
+    "id": 289,
+    "topic": "Identifiers & Keywords",
+    "question": "protected scope",
+    "options": [
+      "Same class",
+      "Same package",
+      "Subclass outside package",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 290,
+    "topic": "Identifiers & Keywords",
+    "question": "default access scope",
+    "options": [
+      "Class only",
+      "Package",
+      "Subclass",
+      "Global"
+    ],
+    "answer": "Package"
+  },
+  {
+    "id": 291,
+    "topic": "Identifiers & Keywords",
+    "question": "private members accessible in",
+    "options": [
+      "Package",
+      "Subclass",
+      "Same class",
+      "Anywhere"
+    ],
+    "answer": "Same class"
+  },
+  {
+    "id": 292,
+    "topic": "Identifiers & Keywords",
+    "question": "interface methods are",
+    "options": [
+      "private",
+      "protected",
+      "public",
+      "default"
+    ],
+    "answer": "public"
+  },
+  {
+    "id": 293,
+    "topic": "Identifiers & Keywords",
+    "question": "interface variables are",
+    "options": [
+      "final",
+      "static",
+      "public",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 294,
+    "topic": "Identifiers & Keywords",
+    "question": "instanceof returns",
+    "options": [
+      "int",
+      "boolean",
+      "Object",
+      "Class"
+    ],
+    "answer": "boolean"
+  },
+  {
+    "id": 295,
+    "topic": "Identifiers & Keywords",
+    "question": "new keyword creates",
+    "options": [
+      "Class",
+      "Object",
+      "Method",
+      "Thread"
+    ],
+    "answer": "Object"
+  },
+  {
+    "id": 296,
+    "topic": "Identifiers & Keywords",
+    "question": "super used to access",
+    "options": [
+      "Current class",
+      "Parent class",
+      "Object",
+      "Interface"
+    ],
+    "answer": "Parent class"
+  },
+  {
+    "id": 297,
+    "topic": "Identifiers & Keywords",
+    "question": "this refers to",
+    "options": [
+      "Class",
+      "Object",
+      "Method",
+      "Constructor"
+    ],
+    "answer": "Object"
+  },
+  {
+    "id": 298,
+    "topic": "Identifiers & Keywords",
+    "question": "return used to",
+    "options": [
+      "Exit class",
+      "Exit JVM",
+      "Exit method",
+      "Exit program"
+    ],
+    "answer": "Exit method"
+  },
+  {
+    "id": 299,
+    "topic": "Identifiers & Keywords",
+    "question": "native methods written in",
+    "options": [
+      "Java",
+      "Bytecode",
+      "C/C++",
+      "Assembly"
+    ],
+    "answer": "C/C++"
+  },
+  {
+    "id": 300,
+    "topic": "Identifiers & Keywords",
+    "question": "enum introduced in",
+    "options": [
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7"
+    ],
+    "answer": "1.5"
+  },
+  {
+    "id": 301,
+    "topic": "Data Types & Variables",
+    "question": "Java is",
+    "options": [
+      "Weakly typed",
+      "Strongly typed",
+      "Dynamically typed",
+      "Untyped"
+    ],
+    "answer": "Strongly typed"
+  },
+  {
+    "id": 302,
+    "topic": "Data Types & Variables",
+    "question": "Size of byte is",
+    "options": [
+      "1 bit",
+      "8 bits",
+      "16 bits",
+      "32 bits"
+    ],
+    "answer": "8 bits"
+  },
+  {
+    "id": 303,
+    "topic": "Data Types & Variables",
+    "question": "Range of byte is",
+    "options": [
+      "-127 to 128",
+      "-128 to 127",
+      "0 to 255",
+      "-256 to 255"
+    ],
+    "answer": "-128 to 127"
+  },
+  {
+    "id": 304,
+    "topic": "Data Types & Variables",
+    "question": "Size of short is",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "4 bytes",
+      "8 bytes"
+    ],
+    "answer": "2 bytes"
+  },
+  {
+    "id": 305,
+    "topic": "Data Types & Variables",
+    "question": "Size of char is",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "4 bytes",
+      "Platform dependent"
+    ],
+    "answer": "2 bytes"
+  },
+  {
+    "id": 306,
+    "topic": "Data Types & Variables",
+    "question": "char follows",
+    "options": [
+      "ASCII",
+      "Unicode",
+      "EBCDIC",
+      "Binary"
+    ],
+    "answer": "Unicode"
+  },
+  {
+    "id": 307,
+    "topic": "Data Types & Variables",
+    "question": "Size of boolean is",
+    "options": [
+      "1 bit",
+      "1 byte",
+      "JVM dependent",
+      "Not defined"
+    ],
+    "answer": "Not defined"
+  },
+  {
+    "id": 308,
+    "topic": "Data Types & Variables",
+    "question": "Default value of boolean is",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "0"
+    ],
+    "answer": "false"
+  },
+  {
+    "id": 309,
+    "topic": "Data Types & Variables",
+    "question": "Default value of object reference",
+    "options": [
+      "0",
+      "false",
+      "null",
+      "Garbage"
+    ],
+    "answer": "null"
+  },
+  {
+    "id": 310,
+    "topic": "Data Types & Variables",
+    "question": "Local variables must be",
+    "options": [
+      "Static",
+      "Final",
+      "Initialized",
+      "Public"
+    ],
+    "answer": "Initialized"
+  },
+  {
+    "id": 311,
+    "topic": "Data Types & Variables",
+    "question": "Instance variables are stored in",
+    "options": [
+      "Stack",
+      "Heap",
+      "Method area",
+      "PC register"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 312,
+    "topic": "Data Types & Variables",
+    "question": "Static variables stored in",
+    "options": [
+      "Heap",
+      "Stack",
+      "Method area",
+      "Native stack"
+    ],
+    "answer": "Method area"
+  },
+  {
+    "id": 313,
+    "topic": "Data Types & Variables",
+    "question": "How many variables named a allowed in same method?",
+    "options": [
+      "1",
+      "2",
+      "Unlimited",
+      "None"
+    ],
+    "answer": "1"
+  },
+  {
+    "id": 314,
+    "topic": "Data Types & Variables",
+    "question": "Variable declared inside method is",
+    "options": [
+      "Instance",
+      "Static",
+      "Local",
+      "Global"
+    ],
+    "answer": "Local"
+  },
+  {
+    "id": 315,
+    "topic": "Data Types & Variables",
+    "question": "Scope of local variable is",
+    "options": [
+      "Entire class",
+      "Entire method",
+      "Block only",
+      "Package"
+    ],
+    "answer": "Block only"
+  },
+  {
+    "id": 316,
+    "topic": "Data Types & Variables",
+    "question": "final local variable",
+    "options": [
+      "Can change",
+      "Must be initialized",
+      "Optional",
+      "Static"
+    ],
+    "answer": "Must be initialized"
+  },
+  {
+    "id": 317,
+    "topic": "Data Types & Variables",
+    "question": "static variables are shared among",
+    "options": [
+      "Methods",
+      "Objects",
+      "Classes",
+      "Threads"
+    ],
+    "answer": "Objects"
+  },
+  {
+    "id": 318,
+    "topic": "Data Types & Variables",
+    "question": "Instance variables get memory during",
+    "options": [
+      "Class loading",
+      "Object creation",
+      "Method call",
+      "Compilation"
+    ],
+    "answer": "Object creation"
+  },
+  {
+    "id": 319,
+    "topic": "Data Types & Variables",
+    "question": "static variables get memory during",
+    "options": [
+      "Object creation",
+      "Method call",
+      "Class loading",
+      "Runtime execution"
+    ],
+    "answer": "Class loading"
+  },
+  {
+    "id": 320,
+    "topic": "Data Types & Variables",
+    "question": "Java supports global variables",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 321,
+    "topic": "Data Types & Variables",
+    "question": "volatile variable stored in",
+    "options": [
+      "CPU cache",
+      "Main memory",
+      "Stack",
+      "Heap only"
+    ],
+    "answer": "Main memory"
+  },
+  {
+    "id": 322,
+    "topic": "Data Types & Variables",
+    "question": "transient variables are",
+    "options": [
+      "Serialized",
+      "Not serialized",
+      "Final",
+      "Static"
+    ],
+    "answer": "Not serialized"
+  },
+  {
+    "id": 323,
+    "topic": "Data Types & Variables",
+    "question": "Variable declared with var (Java 10) is",
+    "options": [
+      "Dynamic",
+      "Weak typed",
+      "Compile time inferred",
+      "Runtime inferred"
+    ],
+    "answer": "Compile time inferred"
+  },
+  {
+    "id": 324,
+    "topic": "Data Types & Variables",
+    "question": "Variable shadowing occurs when",
+    "options": [
+      "Same name in different blocks",
+      "Same name in same scope",
+      "Same name in same method",
+      "Same name in loop"
+    ],
+    "answer": "Same name in different blocks"
+  },
+  {
+    "id": 325,
+    "topic": "Data Types & Variables",
+    "question": "Static variables belong to",
+    "options": [
+      "Object",
+      "Method",
+      "Class",
+      "Thread"
+    ],
+    "answer": "Class"
+  },
+  {
+    "id": 326,
+    "topic": "Data Types & Variables",
+    "question": "Instance variables are created per",
+    "options": [
+      "Class",
+      "Method",
+      "Object",
+      "Thread"
+    ],
+    "answer": "Object"
+  },
+  {
+    "id": 327,
+    "topic": "Data Types & Variables",
+    "question": "Default value for reference variable is",
+    "options": [
+      "0",
+      "Empty",
+      "null",
+      "Undefined"
+    ],
+    "answer": "null"
+  },
+  {
+    "id": 328,
+    "topic": "Data Types & Variables",
+    "question": "Primitive variables store",
+    "options": [
+      "Address",
+      "Object",
+      "Value",
+      "Reference"
+    ],
+    "answer": "Value"
+  },
+  {
+    "id": 329,
+    "topic": "Data Types & Variables",
+    "question": "Reference variables store",
+    "options": [
+      "Value",
+      "Object",
+      "Address",
+      "Method"
+    ],
+    "answer": "Address"
+  },
+  {
+    "id": 330,
+    "topic": "Data Types & Variables",
+    "question": "Java supports pass by",
+    "options": [
+      "Value",
+      "Reference",
+      "Both",
+      "None"
+    ],
+    "answer": "Value"
+  },
+  {
+    "id": 331,
+    "topic": "Literals & Type Casting",
+    "question": "Default type of integer literal",
+    "options": [
+      "byte",
+      "short",
+      "int",
+      "long"
+    ],
+    "answer": "int"
+  },
+  {
+    "id": 332,
+    "topic": "Literals & Type Casting",
+    "question": "Default type of floating literal",
+    "options": [
+      "float",
+      "double",
+      "long",
+      "int"
+    ],
+    "answer": "double"
+  },
+  {
+    "id": 333,
+    "topic": "Literals & Type Casting",
+    "question": "float literal suffix",
+    "options": [
+      "d",
+      "l",
+      "f",
+      "s"
+    ],
+    "answer": "f"
+  },
+  {
+    "id": 334,
+    "topic": "Literals & Type Casting",
+    "question": "long literal suffix",
+    "options": [
+      "f",
+      "d",
+      "l",
+      "b"
+    ],
+    "answer": "l"
+  },
+  {
+    "id": 335,
+    "topic": "Literals & Type Casting",
+    "question": "Octal literal starts with",
+    "options": [
+      "0x",
+      "0",
+      "#",
+      "0b"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 336,
+    "topic": "Literals & Type Casting",
+    "question": "Hexadecimal literal starts with",
+    "options": [
+      "0",
+      "0x",
+      "#",
+      "h"
+    ],
+    "answer": "0x"
+  },
+  {
+    "id": 337,
+    "topic": "Literals & Type Casting",
+    "question": "Binary literal starts with",
+    "options": [
+      "0x",
+      "0",
+      "0b",
+      "1b"
+    ],
+    "answer": "0b"
+  },
+  {
+    "id": 338,
+    "topic": "Literals & Type Casting",
+    "question": "Invalid literal",
+    "options": [
+      "10",
+      "010",
+      "0x10",
+      "089"
+    ],
+    "answer": "089"
+  },
+  {
+    "id": 339,
+    "topic": "Literals & Type Casting",
+    "question": "char literal stored as",
+    "options": [
+      "ASCII",
+      "Unicode value",
+      "Binary",
+      "String"
+    ],
+    "answer": "Unicode value"
+  },
+  {
+    "id": 340,
+    "topic": "Literals & Type Casting",
+    "question": "Narrowing conversion requires",
+    "options": [
+      "Compiler",
+      "JVM",
+      "Explicit cast",
+      "Implicit cast"
+    ],
+    "answer": "Explicit cast"
+  },
+  {
+    "id": 341,
+    "topic": "Literals & Type Casting",
+    "question": "Widening conversion is",
+    "options": [
+      "Unsafe",
+      "Explicit",
+      "Implicit",
+      "Manual"
+    ],
+    "answer": "Implicit"
+  },
+  {
+    "id": 342,
+    "topic": "Literals & Type Casting",
+    "question": "byte → int is",
+    "options": [
+      "Narrowing",
+      "Widening",
+      "Invalid",
+      "Runtime error"
+    ],
+    "answer": "Widening"
+  },
+  {
+    "id": 343,
+    "topic": "Literals & Type Casting",
+    "question": "double → float is",
+    "options": [
+      "Widening",
+      "Narrowing",
+      "Invalid",
+      "Auto"
+    ],
+    "answer": "Narrowing"
+  },
+  {
+    "id": 344,
+    "topic": "Literals & Type Casting",
+    "question": "Type casting checked at",
+    "options": [
+      "Compile time",
+      "Runtime",
+      "Both",
+      "JVM startup"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 345,
+    "topic": "Literals & Type Casting",
+    "question": "boolean can be cast to",
+    "options": [
+      "int",
+      "char",
+      "double",
+      "None"
+    ],
+    "answer": "None"
+  },
+  {
+    "id": 346,
+    "topic": "Literals & Type Casting",
+    "question": "char → int is",
+    "options": [
+      "Invalid",
+      "Narrowing",
+      "Widening",
+      "Error"
+    ],
+    "answer": "Widening"
+  },
+  {
+    "id": 347,
+    "topic": "Literals & Type Casting",
+    "question": "int → byte causes",
+    "options": [
+      "Compile error",
+      "Runtime error",
+      "Data loss",
+      "No issue"
+    ],
+    "answer": "Data loss"
+  },
+  {
+    "id": 348,
+    "topic": "Literals & Type Casting",
+    "question": "String literal stored in",
+    "options": [
+      "Heap",
+      "Stack",
+      "SCP",
+      "Method area"
+    ],
+    "answer": "SCP"
+  },
+  {
+    "id": 349,
+    "topic": "Literals & Type Casting",
+    "question": "SCP stands for",
+    "options": [
+      "String Constant Pool",
+      "Static Constant Pool",
+      "Source Code Pool",
+      "System Cache Pool"
+    ],
+    "answer": "String Constant Pool"
+  },
+  {
+    "id": 350,
+    "topic": "Literals & Type Casting",
+    "question": "String created using new stored in",
+    "options": [
+      "SCP",
+      "Heap",
+      "Stack",
+      "Method area"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 351,
+    "topic": "Arrays",
+    "question": "Array is",
+    "options": [
+      "Primitive",
+      "Object",
+      "Method",
+      "Keyword"
+    ],
+    "answer": "Object"
+  },
+  {
+    "id": 352,
+    "topic": "Arrays",
+    "question": "Array size is",
+    "options": [
+      "Dynamic",
+      "Fixed",
+      "Flexible",
+      "Optional"
+    ],
+    "answer": "Fixed"
+  },
+  {
+    "id": 353,
+    "topic": "Arrays",
+    "question": "Array index starts from",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "Any"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 354,
+    "topic": "Arrays",
+    "question": "Default value of int array element",
+    "options": [
+      "null",
+      "1",
+      "0",
+      "Garbage"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": 355,
+    "topic": "Arrays",
+    "question": "Default value of object array element",
+    "options": [
+      "0",
+      "false",
+      "null",
+      "Empty"
+    ],
+    "answer": "null"
+  },
+  {
+    "id": 356,
+    "topic": "Arrays",
+    "question": "2D array is",
+    "options": [
+      "Matrix",
+      "Array of arrays",
+      "Single block",
+      "Primitive"
+    ],
+    "answer": "Array of arrays"
+  },
+  {
+    "id": 357,
+    "topic": "Arrays",
+    "question": "Jagged array means",
+    "options": [
+      "Same size rows",
+      "Different size rows",
+      "Fixed rows",
+      "Dynamic columns"
+    ],
+    "answer": "Different size rows"
+  },
+  {
+    "id": 358,
+    "topic": "Arrays",
+    "question": "Array stored in",
+    "options": [
+      "Stack",
+      "Heap",
+      "Method area",
+      "PC register"
+    ],
+    "answer": "Heap"
+  },
+  {
+    "id": 359,
+    "topic": "Arrays",
+    "question": "Length of array obtained by",
+    "options": [
+      "length()",
+      "size()",
+      "length",
+      "getLength()"
+    ],
+    "answer": "length"
+  },
+  {
+    "id": 360,
+    "topic": "Arrays",
+    "question": "ArrayIndexOutOfBoundsException is",
+    "options": [
+      "Compile time",
+      "Runtime",
+      "Error",
+      "Warning"
+    ],
+    "answer": "Runtime"
+  },
+  {
+    "id": 361,
+    "topic": "Arrays",
+    "question": "Negative array size causes",
+    "options": [
+      "Compile error",
+      "Runtime exception",
+      "Warning",
+      "GC"
+    ],
+    "answer": "Runtime exception"
+  },
+  {
+    "id": 362,
+    "topic": "Arrays",
+    "question": "new int[0] is",
+    "options": [
+      "Invalid",
+      "Runtime error",
+      "Valid",
+      "Compile error"
+    ],
+    "answer": "Valid"
+  },
+  {
+    "id": 363,
+    "topic": "Arrays",
+    "question": "new int[-1] causes",
+    "options": [
+      "Compile error",
+      "Runtime error",
+      "Valid",
+      "Warning"
+    ],
+    "answer": "Runtime error"
+  },
+  {
+    "id": 364,
+    "topic": "Arrays",
+    "question": "Arrays can store",
+    "options": [
+      "Only primitives",
+      "Only objects",
+      "Both",
+      "None"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 365,
+    "topic": "Arrays",
+    "question": "Multidimensional arrays are",
+    "options": [
+      "Continuous",
+      "Discontinuous",
+      "Linear",
+      "Static"
+    ],
+    "answer": "Discontinuous"
+  },
+  {
+    "id": 366,
+    "topic": "Arrays",
+    "question": "For-each loop works on",
+    "options": [
+      "Arrays",
+      "Collections",
+      "Both",
+      "None"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 367,
+    "topic": "Arrays",
+    "question": "For-each cannot modify",
+    "options": [
+      "Value",
+      "Index",
+      "Object",
+      "Reference"
+    ],
+    "answer": "Index"
+  },
+  {
+    "id": 368,
+    "topic": "Arrays",
+    "question": "Array declared but not initialized",
+    "options": [
+      "Compile error",
+      "Runtime error",
+      "Null reference",
+      "Default values"
+    ],
+    "answer": "Null reference"
+  },
+  {
+    "id": 369,
+    "topic": "Arrays",
+    "question": "Array reference stored in",
+    "options": [
+      "Heap",
+      "Stack",
+      "Method area",
+      "PC register"
+    ],
+    "answer": "Stack"
+  },
+  {
+    "id": 370,
+    "topic": "Arrays",
+    "question": "Object array stores",
+    "options": [
+      "Objects",
+      "References",
+      "Values",
+      "Methods"
+    ],
+    "answer": "References"
+  },
+  {
+    "id": 371,
+    "topic": "Arrays",
+    "question": "Arrays are",
+    "options": [
+      "Mutable",
+      "Immutable",
+      "Final",
+      "Static"
+    ],
+    "answer": "Mutable"
+  },
+  {
+    "id": 372,
+    "topic": "Arrays",
+    "question": "Length of array is",
+    "options": [
+      "Method",
+      "Variable",
+      "Constant",
+      "Keyword"
+    ],
+    "answer": "Variable"
+  },
+  {
+    "id": 373,
+    "topic": "Arrays",
+    "question": "Arrays can be passed to methods",
+    "options": [
+      "By value",
+      "By reference",
+      "By copy",
+      "Not allowed"
+    ],
+    "answer": "By value"
+  },
+  {
+    "id": 374,
+    "topic": "Arrays",
+    "question": "Anonymous array created using",
+    "options": [
+      "{}",
+      "new",
+      "Both",
+      "None"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 375,
+    "topic": "Arrays",
+    "question": "Arrays belong to",
+    "options": [
+      "java.lang",
+      "java.util",
+      "java.io",
+      "Default"
+    ],
+    "answer": "java.lang"
+  },
+  {
+    "id": 376,
+    "topic": "Arrays",
+    "question": "int[][] a = new int[3][] means",
+    "options": [
+      "Invalid",
+      "Fixed columns",
+      "Jagged",
+      "Square matrix"
+    ],
+    "answer": "Jagged"
+  },
+  {
+    "id": 377,
+    "topic": "Arrays",
+    "question": "a.length for 2D array gives",
+    "options": [
+      "Rows",
+      "Columns",
+      "Elements",
+      "Size"
+    ],
+    "answer": "Rows"
+  },
+  {
+    "id": 378,
+    "topic": "Arrays",
+    "question": "a[0].length gives",
+    "options": [
+      "Rows",
+      "Columns",
+      "Total size",
+      "Address"
+    ],
+    "answer": "Columns"
+  },
+  {
+    "id": 379,
+    "topic": "Arrays",
+    "question": "Arrays support generics",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 380,
+    "topic": "Arrays",
+    "question": "Arrays are type safe",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 381,
+    "topic": "main",
+    "question": "main method signature",
+    "options": [
+      "public static void main(String[] args)",
+      "static public void main(String args[])",
+      "Both",
+      "None"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 382,
+    "topic": "main",
+    "question": "main method must be",
+    "options": [
+      "public",
+      "static",
+      "void",
+      "All"
+    ],
+    "answer": "All"
+  },
+  {
+    "id": 383,
+    "topic": "main",
+    "question": "JVM looks for main at",
+    "options": [
+      "Compile time",
+      "Runtime",
+      "Load time",
+      "Link time"
+    ],
+    "answer": "Runtime"
+  },
+  {
+    "id": 384,
+    "topic": "main",
+    "question": "main can be overloaded",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 385,
+    "topic": "main",
+    "question": "JVM calls",
+    "options": [
+      "Any main",
+      "Exact signature main",
+      "First main",
+      "Static block"
+    ],
+    "answer": "Exact signature main"
+  },
+  {
+    "id": 386,
+    "topic": "main",
+    "question": "Return type of main must be",
+    "options": [
+      "int",
+      "void",
+      "String",
+      "Object"
+    ],
+    "answer": "void"
+  },
+  {
+    "id": 387,
+    "topic": "main",
+    "question": "args array stores",
+    "options": [
+      "Input values",
+      "Output values",
+      "Objects",
+      "Methods"
+    ],
+    "answer": "Input values"
+  },
+  {
+    "id": 388,
+    "topic": "main",
+    "question": "main method can be final",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 389,
+    "topic": "main",
+    "question": "main can be private",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 390,
+    "topic": "main",
+    "question": "static block executes",
+    "options": [
+      "After main",
+      "Before main",
+      "With main",
+      "Never"
+    ],
+    "answer": "Before main"
+  },
+  {
+    "id": 391,
+    "topic": "main",
+    "question": "Multiple static blocks execute",
+    "options": [
+      "Random",
+      "Bottom-up",
+      "Top-down",
+      "JVM decides"
+    ],
+    "answer": "Top-down"
+  },
+  {
+    "id": 392,
+    "topic": "main",
+    "question": "Source file can contain",
+    "options": [
+      "One class only",
+      "One public class",
+      "Multiple classes",
+      "Both B and C"
+    ],
+    "answer": "Both B and C"
+  },
+  {
+    "id": 393,
+    "topic": "main",
+    "question": "File name must match",
+    "options": [
+      "Any class",
+      "First class",
+      "Public class",
+      "Last class"
+    ],
+    "answer": "Public class"
+  },
+  {
+    "id": 394,
+    "topic": "main",
+    "question": "If no public class, file name",
+    "options": [
+      "Must match class",
+      "Anything",
+      "Error",
+      "JVM decides"
+    ],
+    "answer": "Anything"
+  },
+  {
+    "id": 395,
+    "topic": "main",
+    "question": "Package statement must be",
+    "options": [
+      "Anywhere",
+      "Last line",
+      "First line",
+      "Optional but middle"
+    ],
+    "answer": "First line"
+  },
+  {
+    "id": 396,
+    "topic": "main",
+    "question": "import statement comes",
+    "options": [
+      "Before package",
+      "After package",
+      "After class",
+      "Anywhere"
+    ],
+    "answer": "After package"
+  },
+  {
+    "id": 397,
+    "topic": "main",
+    "question": "Default package means",
+    "options": [
+      "No package statement",
+      "java.lang",
+      "java.util",
+      "unnamed"
+    ],
+    "answer": "No package statement"
+  },
+  {
+    "id": 398,
+    "topic": "main",
+    "question": "One source file can have",
+    "options": [
+      "One package",
+      "Multiple packages",
+      "No package",
+      "Both A and C"
+    ],
+    "answer": "Both A and C"
+  },
+  {
+    "id": 399,
+    "topic": "main",
+    "question": "Order: package → import → class",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "id": 400,
+    "topic": "main",
+    "question": "Compilation unit is",
+    "options": [
+      "Class",
+      "Method",
+      "Source file",
+      "Package"
+    ],
+    "answer": "Source file"
+  },
+  {
+    "id": 401,
+    "topic": "main",
+    "question": "JVM starts execution from",
+    "options": [
+      "Static block",
+      "main method",
+      "First line",
+      "Constructor"
+    ],
+    "answer": "main method"
+  },
+  {
+    "id": 402,
+    "topic": "main",
+    "question": "Constructor is",
+    "options": [
+      "Method",
+      "Block",
+      "Special member",
+      "Keyword"
+    ],
+    "answer": "Special member"
+  },
+  {
+    "id": 403,
+    "topic": "main",
+    "question": "Constructor name same as",
+    "options": [
+      "Method",
+      "Class",
+      "Object",
+      "File"
+    ],
+    "answer": "Class"
+  },
+  {
+    "id": 404,
+    "topic": "main",
+    "question": "Constructor return type",
+    "options": [
+      "void",
+      "class name",
+      "none",
+      "Object"
+    ],
+    "answer": "none"
+  },
+  {
+    "id": 405,
+    "topic": "main",
+    "question": "Default constructor provided by",
+    "options": [
+      "Programmer",
+      "Compiler",
+      "JVM",
+      "OS"
+    ],
+    "answer": "Compiler"
+  },
+  {
+    "id": 406,
+    "topic": "main",
+    "question": "If constructor defined, default constructor",
+    "options": [
+      "Exists",
+      "Not created"
+    ],
+    "answer": "Not created"
+  },
+  {
+    "id": 407,
+    "topic": "main",
+    "question": "Constructors can be overloaded",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": 408,
+    "topic": "main",
+    "question": "Constructors can be static",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": 409,
+    "topic": "main",
+    "question": "this() must be",
+    "options": [
+      "Anywhere",
+      "Last statement",
+      "First statement",
+      "Optional"
+    ],
+    "answer": "First statement"
+  },
+  {
+    "id": 410,
+    "topic": "main",
+    "question": "super() called",
+    "options": [
+      "Explicitly only",
+      "Implicitly",
+      "Both",
+      "Never"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 411,
+    "topic": "main",
+    "question": "If no super(), JVM calls",
+    "options": [
+      "Parameterized",
+      "Object()",
+      "null",
+      "Error"
+    ],
+    "answer": "Object()"
+  },
+  {
+    "id": 412,
+    "topic": "main",
+    "question": "Constructor chaining happens using",
+    "options": [
+      "this",
+      "super",
+      "Both",
+      "None"
+    ],
+    "answer": "Both"
+  },
+  {
+    "id": 413,
+    "topic": "main",
+    "question": "Object class belongs to",
+    "options": [
+      "java.util",
+      "java.io",
+      "java.lang",
+      "default"
+    ],
+    "answer": "java.lang"
+  },
+  {
+    "id": 414,
+    "topic": "main",
+    "question": "Every class directly/indirectly extends",
+    "options": [
+      "String",
+      "Class",
+      "Object",
+      "JVM"
+    ],
+    "answer": "Object"
+  },
+  {
+    "id": 415,
+    "topic": "main",
+    "question": "finalize() called by",
+    "options": [
+      "Programmer",
+      "JVM",
+      "Compiler",
+      "OS"
+    ],
+    "answer": "JVM"
+  },
+  {
+    "id": 416,
+    "topic": "main",
+    "question": "finalize() is used for",
+    "options": [
+      "Memory allocation",
+      "Resource cleanup",
+      "Threading",
+      "Security"
+    ],
+    "answer": "Resource cleanup"
+  },
+  {
+    "id": 417,
+    "topic": "main",
+    "question": "finalize() execution is",
+    "options": [
+      "Guaranteed",
+      "Not guaranteed",
+      "Immediate",
+      "Manual"
+    ],
+    "answer": "Not guaranteed"
+  },
+  {
+    "id": 418,
+    "topic": "main",
+    "question": "Object eligible for GC when",
+    "options": [
+      "Reference lost",
+      "finalize called",
+      "Program ends",
+      "JVM ends"
+    ],
+    "answer": "Reference lost"
+  },
+  {
+    "id": 419,
+    "topic": "main",
+    "question": "JVM exits using",
+    "options": [
+      "exit()",
+      "System.exit()",
+      "Runtime.exit()",
+      "quit()"
+    ],
+    "answer": "System.exit()"
+  },
+  {
+    "id": 420,
+    "topic": "main",
+    "question": "System.exit(0) means",
+    "options": [
+      "Error",
+      "Normal termination",
+      "Forced GC",
+      "Exception"
+    ],
+    "answer": "Normal termination"
+  }
+]
